@@ -13,7 +13,7 @@ Quick Draft Calculator is an offline toolkit for deck officers.
 - Every result shows its formula on tap
 - Works fully offline. Your data stays on your device: no account, no ads, no tracking.
 
-Free for 2 months. After that, one single payment of ₱200 unlocks it for life. No subscription.
+Free for 30 days. After that, one single payment of ₱200 unlocks it for life. No subscription.
 
 Results are an aid to calculation. Always check against the ship's approved stability and loading documents.
 

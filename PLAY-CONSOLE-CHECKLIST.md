@@ -30,10 +30,10 @@
 - Then release to production, target the Philippines first or all countries.
 
 ## How the licence works in the app
-- First launch starts a 60-day free trial (stored on the device). Menu shows days left; a reminder shows in the last 7 days.
-- After day 60 the app is locked behind an unlock screen (price shown from Google Play, ₱200). Users can still back up their data from that screen.
+- First launch starts a 30-day free trial (stored on the device). Menu shows days left; a reminder shows in the last 7 days.
+- After day 30 the app is locked behind an unlock screen (price shown from Google Play, ₱200). Users can still back up their data from that screen.
 - Unlock is verified with Google Play on each start; a refund removes it. Reinstalling = "Restore purchase".
-- Limit: the trial clock is local. Clearing app data or reinstalling restarts the 60 days. That cannot be prevented without your own server.
+- Limit: the trial clock is local. Clearing app data or reinstalling restarts the 30 days. That cannot be prevented without your own server.
 
 ## Automatic Play release (GitHub Actions)
 The web app updates by itself (the Play app loads the live site). The Play **version number** changes only with a new bundle, built by the workflow `Play release`.

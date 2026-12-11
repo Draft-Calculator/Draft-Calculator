@@ -440,12 +440,6 @@ html body .cdt .calc{font-size:14px;white-space:nowrap;overflow:visible}
 html body .cdt tfoot td:nth-child(2){display:table-cell}html body .cdt tfoot td:nth-child(3){display:table-cell}html body .cdt tfoot td:nth-child(4){display:none}
 html body .tltabs{flex-wrap:wrap;overflow:visible;gap:6px;padding:6px 12px}html body .tltabs button{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;margin:0}html body .tltabs button.on{border-color:#4da3ff;background:#1f3a5c;color:#fff}html body #tl>.card{margin-top:10px}
 html body input.wbad,html body .calc.wbad,html body select.wbad{border:2px solid #e5534b!important;box-shadow:0 0 0 3px #e5534b33}
-html body #refBox{margin:10px 12px 14px}html body #refBox details{border:1px solid #2c4058;border-radius:14px;background:#162130;padding:0}
-html body #refBox summary{cursor:pointer;padding:14px;font-weight:700;font-size:14px;color:#4da3ff;list-style:none}html body #refBox summary::-webkit-details-marker{display:none}
-html body #refBox .rf{padding:0 14px 14px;font-size:13px;color:#b4c3d6}html body #refBox .rf p{margin:0 0 10px}
-html body #refBox button{background:#1d6fa8;color:#fff;border:0;border-radius:10px;padding:11px 14px;font-weight:700;font-size:14px;cursor:pointer;width:100%}
-html body #refBox .rr{display:flex;gap:8px;margin-top:8px}html body #refBox .rr input{flex:1;min-width:0;height:44px;border-radius:10px;border:1px solid #2c4058;padding:0 10px;font-size:14px}html body #refBox .rr button{width:auto}
-html body #refBox .rn{font-size:12px;margin-top:8px}
 html body .tile select{font-size:13px;padding:0 4px;text-align-last:center}
 /* compact pass */
 html body .card{border-radius:12px;margin-bottom:8px}
@@ -459,9 +453,27 @@ html body .itn{gap:6px;padding:6px 10px 10px}
 html body .cdt td,html body .cdt th{padding:3px 3px}html body .cdt .calc{font-size:13px}
 html body .tltabs{padding:4px 10px;gap:5px}html body .tltabs button{padding:6px 11px;font-size:12.5px}
 html body table input,html body table .calc{min-height:30px;height:30px;font-size:13.5px}
-html body #refBox .rr input{height:36px}
 html body #ttl .ti{display:none!important}
 html body #llt td:first-child input{font-size:11.5px;padding:0 3px}
+html body #suS{position:fixed;inset:0;z-index:9500;background:#020814b8;display:none;align-items:flex-end;justify-content:center;font:14px/1.45 system-ui,Arial,sans-serif;color:#e8eef6}
+html body #suS.on{display:flex}html body #suS .sb{width:100%;max-width:440px;margin:0 8px 10px;background:#162130;border:1px solid #2c4058;border-radius:18px;padding:16px 16px 14px;box-shadow:0 10px 40px #000c}
+html body #suS .dots{display:flex;gap:6px;margin-bottom:10px;align-items:center}html body #suS .dots i{height:6px;flex:1;border-radius:4px;background:#2c4058}html body #suS .dots i.on{background:#4da3ff}html body #suS .dots span{font-size:11px;color:#9fb2c8;margin-left:4px;white-space:nowrap}
+html body #suS h3{margin:0 0 4px;font-size:17px;color:#fff}html body #suS p{margin:0 0 12px;color:#b4c3d6}
+html body #suS button{width:100%;height:42px;border-radius:11px;font-weight:700;font-size:15px;cursor:pointer;margin-bottom:8px;border:1px solid #2c4058;background:#1d2b3d;color:#c9d6e5}html body #suS button.p{background:#1d6fa8;color:#fff;border:0;height:44px}
+html body #suS .ft{text-align:center;font-size:11.5px;color:#8ea3bb;margin-top:2px}html body #suS .ft a{color:#4da3ff;text-decoration:underline;cursor:pointer}
+html body #suS .ls{margin:0 0 12px;border:1px solid #2c4058;border-radius:12px;overflow:hidden}html body #suS .ls div{display:flex;align-items:center;gap:10px;padding:9px 12px;border-bottom:1px solid #22344a;background:#101a28}html body #suS .ls div:last-child{border:0}
+html body #suS .ls b{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;border:1.5px solid #4a6078;color:#8ea3bb}html body #suS .ls .ok b{background:#1f7a46;border:0;color:#fff}html body #suS .ls .nx b{background:#1d6fa8;border:0;color:#fff}html body #suS .ls em{font-style:normal;font-size:12px;color:#9fb2c8}html body #suS .ls .ok em{color:#5fd08d}html body #suS .ls span{flex:1}
+html body #menuBtn .sub{position:absolute;top:2px;right:2px;background:#e5534b;color:#fff;border-radius:9px;font:700 10px system-ui,sans-serif;padding:1px 5px;pointer-events:none}
+/* centred values */
+html body .calc,html body .vr .calc,html body .tile .calc,html body .cmp .calc,html body #groups td .calc,html body #cd td .calc{display:flex;align-items:center;justify-content:center!important;text-align:center!important;flex-wrap:wrap;column-gap:4px;line-height:1.15}
+html body .calc small,html body .calc .u,html body .calc .tag,html body .calc em{position:static!important;display:block;width:100%;text-align:center;font-size:9.5px;line-height:1;margin:0;opacity:.75}
+html body .calc[data-k]{padding-left:14px;padding-right:14px}html body .calc[data-k]::after{top:3px;right:4px}
+html body .tile .sgn input{padding-left:22px!important;padding-right:22px!important;text-align:center!important}
+html body #groups .sgn input,html body #capg .sgn input,html body .vtb .sgn input{text-align:center!important;padding-right:19px!important}
+html body table input,html body .tile input,html body .tile select{text-align:center}
+html body .calc[data-k]::after,html body .calc[data-tag]::after{content:"ⓘ"!important;position:absolute;top:3px;right:4px;margin:0;font-size:8.5px;font-weight:400;color:#6f8399;opacity:.7}
+html body .calc[data-tag]:not([data-tag=""]){flex-direction:column;row-gap:1px}
+html body .calc[data-tag]:not([data-tag=""])::before{content:attr(data-tag);font-size:9px;font-weight:700;line-height:1;color:#4da3ff;text-transform:none}
 </style></head><body>
 <div class="bar"><button id="menuBtn" aria-label="Menu">☰</button><h1 id="ttl">QUICK DRAFT CALCULATION</h1></div>
 <div id="drawer"><div class="bk"></div><nav><h3>Menu</h3><div class="vnm" id="vnm"></div><button data-v="ds" class="on">Draft Survey</button><button data-v="sp">Ship's Particulars</button><button data-v="cap">Capacity Plan</button><button data-v="hy">Hydrostatic Table</button><button data-v="dwc">Deadweight Calculation</button><button data-v="qd">Daily Draft Calculation</button><button data-v="vp">Voyage Draft Plan</button><button data-v="trm">Trimming</button><button data-v="cd">Cargo Distribution (Fill %)</button><button data-v="rc">Remaining Cargo</button><button data-v="tl">Tools</button><div class="dsep"></div><button id="slotBtn">💾 Saved files (in app)</button><button id="bkp">⬇ Backup all data</button><button id="aboutBtn">About &amp; Privacy</button><label for="rstIn" class="dlab">⬆ Restore backup</label><input type="file" id="rstIn" style="position:absolute;opacity:0;width:1px;height:1px"></nav></div>
@@ -1807,7 +1819,7 @@ $("ttl").onclick=()=>{const v=CURV;if(!GUIDE[v])return;const gi=N.findIndex(t=>t
  pgOpen(TT[v]+" – guide",html||'<div class="abt">The guide of this page is not available.</div>',first>=0);
  $("pgnt").onclick=()=>{pgClose();cur={t:gi,s:first,edit:false};nRender();document.querySelector('#drawer [data-v="nt"]').click()}};
 const APPV="1.0.0";
-$("aboutBtn").onclick=()=>{dr.classList.remove("open");pgOpen("About",`<div class="abt"><h4>Quick Draft Calculator</h4><p>Version ${APPV}. A set of calculators for ship officers: quick draft, draft survey, voyage draft plan, deadweight, trimming, cargo distribution and ship's particulars with a hydrostatic table.</p><h4>Important</h4><p>This is a planning and cross-check tool. It does not replace the ship's approved loading instrument, the class-approved stability software, the stability booklet, or the judgement of the Master and the officers. Check the results against the ship's own data before relying on them. The results depend on the data you enter, including the hydrostatic table.</p><h4>Privacy</h4><p>All entries, vessels, tables, notes and records are kept only on this device. The app has no account, no advertising, no tracking and sends no data anywhere. A backup file is made only when you tap Backup. Clearing the app data or uninstalling the app removes your data, so make a backup regularly.</p><h4>Licence</h4><p>The app is free to use for 2 months. After that a single one-time payment unlocks it for good. There is no subscription. Payment is handled by Google Play; the app never sees your card or account details.</p><h4>Units</h4><p>Metres, tonnes, nautical miles, knots and degrees Celsius. Mid G: − forward, + aft of midship. Trim: + by the stern. ZD: east −, west +.</p></div>`,false)};
+$("aboutBtn").onclick=()=>{dr.classList.remove("open");pgOpen("About",`<div class="abt"><h4>Quick Draft Calculator</h4><p>Version ${APPV}. A set of calculators for ship officers: quick draft, draft survey, voyage draft plan, deadweight, trimming, cargo distribution and ship's particulars with a hydrostatic table.</p><h4>Important</h4><p>This is a planning and cross-check tool. It does not replace the ship's approved loading instrument, the class-approved stability software, the stability booklet, or the judgement of the Master and the officers. Check the results against the ship's own data before relying on them. The results depend on the data you enter, including the hydrostatic table.</p><h4>Privacy</h4><p>All entries, vessels, tables, notes and records are kept only on this device. The app has no account, no advertising, no tracking and sends no data anywhere. A backup file is made only when you tap Backup. Clearing the app data or uninstalling the app removes your data, so make a backup regularly.</p><h4>Licence</h4><p>The app is free to use for 30 days. After that a single one-time payment unlocks it for good. There is no subscription. Payment is handled by Google Play; the app never sees your card or account details.</p><h4>Units</h4><p>Metres, tonnes, nautical miles, knots and degrees Celsius. Mid G: − forward, + aft of midship. Trim: + by the stern. ZD: east −, west +.</p></div>`,false)};
 ["sp","qd","ds","vp","trm","cd","dwc","cap","rc","tl"].forEach(i=>{const e=$(i);if(e)e.classList.add("col2")});
 qdLink();vpLink();restore();document.querySelectorAll("#groups tbody tr").forEach(tr=>{const w=tr.querySelector(".w");if(w&&(w.value===""||+w.value===0)){if(tr.dataset.tid)QHIDE.add(tr.dataset.tid);tr.remove()}});QREADY=true;READY=true;
 
@@ -1899,14 +1911,14 @@ var S=[
 ["You are ready","Open ⓘ next to a page title for the full instructions. Fair winds!","ds",null]];
 var i=0,O=$("tourO"),C=O.querySelector(".tc");
 function clr(){document.querySelectorAll(".tour-hl").forEach(function(e){e.classList.remove("tour-hl")})}
-function go(n){i=Math.max(0,Math.min(S.length-1,n));var s=S[i];clr();var b=document.querySelector('#drawer [data-v="'+s[2]+'"]');if(b)b.click();
+function go(n){i=Math.max(0,Math.min(S.length-1,n));var s=S[i];clr();var b=document.querySelector('#drawer [data-v="'+s[2]+'"]');if(b){b._su=1;b.click();b._su=0}
  O.classList.add("on");C.querySelector("h3").textContent=s[0];C.querySelector("p").textContent=s[1];
  C.querySelector(".dots").innerHTML=S.map(function(_,k){return'<i class="'+(k<=i?"on":"")+'"></i>'}).join("");
  C.querySelector(".nx").textContent=i==S.length-1?"Finish":"Next";C.querySelector(".bk").style.visibility=i?"visible":"hidden";
  setTimeout(function(){var t=s[3]?(s[2]&&s[3]!="#menuBtn"?document.querySelector("#"+s[2]+" "+s[3].replace(/^#[a-z]+ /,"")):document.querySelector(s[3])):null;if(s[3]&&!t)t=document.querySelector(s[3]);var pos="bot";
   if(t&&t.offsetParent!==null||t&&t.id==="menuBtn"){t.classList.add("tour-hl");try{t.scrollIntoView({block:"center",behavior:"smooth"})}catch(e){}var r=t.getBoundingClientRect();pos=r.top>innerHeight*0.5?"top":"bot"}
   C.className="tc "+pos},250)}
-function end(){O.classList.remove("on");clr();try{localStorage.setItem("qdTour","1")}catch(e){}}
+function end(){O.classList.remove("on");clr();var first=false;try{first=localStorage.getItem("qdTour")!=="1";localStorage.setItem("qdTour","1")}catch(e){}if(first)setTimeout(function(){window.startSetup&&window.startSetup(true)},400)}
 C.querySelector(".nx").onclick=function(){if(i>=S.length-1){end();var d=document.querySelector('#drawer [data-v="ds"]');d&&d.click()}else go(i+1)};
 C.querySelector(".bk").onclick=function(){go(i-1)};C.querySelector(".sk").onclick=end;
 window.startTour=function(){var d=$("drawer");d&&d.classList.remove("open");go(0)};
@@ -1930,17 +1942,17 @@ if(!seen&&!navigator.webdriver)setTimeout(function(){var w=$("licWall");if(w&&w.
 #licToast{position:fixed;left:12px;right:12px;bottom:76px;z-index:9998;background:#162130;border:1px solid #e8a91f;color:#e8eef6;border-radius:10px;padding:10px 12px;font-size:12.5px;text-align:center;display:none}
 </style>
 <div id="licWall" role="dialog" aria-modal="true"><div class="lb"><h2>Your free trial has ended</h2>
-<p>Quick Draft Calculator is free for 2 months. To keep using it, unlock it once. No subscription, no ads, yours for life.</p>
+<p>Quick Draft Calculator is free for 30 days. To keep using it, unlock it once. No subscription, no ads, yours for life.</p>
 <div class="pr" id="licPrice">₱200</div><p style="margin-bottom:4px">one-time payment</p>
 <button class="pri" id="licBuy">Unlock for ₱200</button><button id="licRestore">Restore purchase</button><button id="licBk">Back up my data</button>
 <div class="lm" id="licMsg"></div><a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a></div></div>
 <div id="licToast"></div>
 <script>(function(){
-var SKU="lifetime_unlock",TRIAL=60,DAY=864e5,K="qdLic",st={},$=function(i){return document.getElementById(i)};
+var SKU="lifetime_unlock",TRIAL=30,DAY=864e5,K="qdLic",st={},$=function(i){return document.getElementById(i)};
 try{st=JSON.parse(localStorage.getItem(K)||"{}")||{}}catch(e){st={}}
 var now=Math.max(Date.now(),st.last||0);if(!st.start)st.start=now;st.last=now;sv();
 function sv(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
-function left(){now=Math.max(Date.now(),st.last||0);st.last=now;return Math.ceil((st.start+(TRIAL+(st.bonus||0))*DAY-now)/DAY)}
+function left(){now=Math.max(Date.now(),st.last||0);st.last=now;return Math.ceil((st.start+TRIAL*DAY-now)/DAY)}
 function msg(t){$("licMsg").textContent=t||""}
 var price="₱200";
 function ui(){var d=left(),paid=!!st.paid,lock=!paid&&d<=0,box=$("licBox");
@@ -1961,27 +1973,49 @@ async function buy(){msg("");var s=await svc();if(!s){msg("To unlock, open the a
 $("licBuy").onclick=buy;$("licRestore").onclick=function(){verify(false)};$("licBk").onclick=function(){var b=$("bkp");if(b)b.click()};
 var nav=document.querySelector("#drawer nav"),ds=nav&&nav.querySelector(".dsep");if(nav){var b=document.createElement("div");b.id="licBox";nav.insertBefore(b,ds||nav.firstChild)}
 
-/* ---- refer a friend (v1: link + reward code, no server) ---- */
-function h1(t,sd){var h=sd;for(var i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619);h^=h>>>13}return(h>>>0).toString(36).toUpperCase().padStart(5,"0").slice(-5)}
-function hs(t){t="qdc.ref.v2|"+t;return(h1(t,2166136261)+h1(t.split("").reverse().join(""),374761393)).slice(0,8)}
-var MAXB=150;
-if(!st.id){var A="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",x="";for(var i=0;i<6;i++)x+=A[Math.floor(Math.random()*A.length)];st.id=x;sv()}
-try{var q=new URLSearchParams(location.search).get("ref");if(q&&/^[A-Z2-9]{6}$/.test(q)&&!st.refd&&q!==st.id&&!st.paid){st.refd=q;st.bonus=Math.min((st.bonus||0)+30,MAXB);sv();setTimeout(function(){var e=$("licToast");if(e){e.textContent="Welcome! You got 1 extra free month from a friend's invitation.";e.style.display="block";setTimeout(function(){e.style.display="none"},7000)}ui();refUI()},600)}}catch(e){}
-function refUI(){var b=$("refBox");if(!b)return;var link=location.origin+location.pathname+"?ref="+st.id;
- b.innerHTML='<details><summary>Refer a friend: +1 month each</summary><div class="rf"><p>Share your link. Your friend gets <b>1 extra month free</b> (on top of the 2 months). When your friend sends you their thank-you code, enter it below and you get <b>1 extra month</b> too.</p><button type="button" id="refShare">Share my link</button>'+(st.refd?'<p>Your thank-you code for your friend: <b>'+st.id+'-'+hs(st.refd+"|"+st.id)+'</b></p>':"")+'<div class="rr"><input id="refIn" placeholder="Friend\'s thank-you code" autocapitalize="characters"><button type="button" id="refGo">Add</button></div><div class="lm" id="refMsg"></div><p class="rn">Bonus months so far (maximum 5): '+((st.bonus||0)/30)+'</p></div></details>';
- $("refShare").onclick=function(){var t="Try Quick Draft Calculator for ship officers. You get an extra free month with my link: "+link;if(navigator.share)navigator.share({title:"Quick Draft Calculator",text:t,url:link}).catch(function(){});else if(navigator.clipboard){navigator.clipboard.writeText(t);$("refMsg").textContent="Link copied."}else $("refMsg").textContent=link};
- $("refGo").onclick=function(){var m=$("refMsg"),nw=Date.now();st.used=st.used||[];st.fails=(st.fails||[]).filter(function(t){return nw-t<36e5});
- if(st.fails.length>=5){m.textContent="Too many wrong codes. Try again in an hour.";return}
- var v=($("refIn").value||"").trim().toUpperCase().split("-");
- function bad(msg){st.fails.push(nw);sv();m.textContent=msg||"That code is not valid."}
- if(v.length!=2||!/^[A-Z2-9]{6}$/.test(v[0])||v[0]===st.id)return bad();
- if(st.used.indexOf(v[0])>-1){m.textContent="That friend was already counted.";return}
- if(v[1]!==hs(st.id+"|"+v[0]))return bad();
- if((st.bonus||0)>=MAXB){m.textContent="You have reached the maximum of "+MAXB/30+" bonus months.";return}
- st.used.push(v[0]);st.bonus=Math.min((st.bonus||0)+30,MAXB);sv();ui();refUI();$("refMsg").textContent="+1 month added. Thank you!"}}
-var rb=document.createElement("div");rb.id="refBox";if(nav)nav.insertBefore(rb,$("licBox").nextSibling);
-ui();refUI();getPrice();verify(true);
+ui();getPrice();verify(true);
 document.addEventListener("visibilitychange",function(){if(!document.hidden){ui();verify(true)}});setInterval(ui,6e4);
 window.__lic=function(){return{start:st.start,paid:!!st.paid,left:left()}};
-})();</script>
+})();
+/* ---------- first-time setup prompts + "set up first" gate ---------- */
+(function(){try{
+var $=function(i){return document.getElementById(i)},AUTO=!navigator.webdriver;
+var ST=[["sp","Ship's particulars","Name, LPP, depth, lightship and constant.","Ship's particulars"],["hy","Hydrostatic table","Import the ship's table (Excel / CSV) or type the rows. Every page reads displacement, TPC, MTC and LCF from it.","Import or enter table"],["cap","Capacity plan","Enter each hold and tank: volume and Mid G (− forward, + aft). Daily Draft, Voyage Plan and Cargo Distribution use them.","Enter holds and tanks"],["ll","Load lines","Enter the maximum draft of each load line (on the Ship's particulars page). Deadweight uses them.","Enter load line drafts"]];
+var NEED={ds:["sp","hy"],qd:["sp","hy"],vp:["sp","hy","cap"],trm:["sp","hy"],cd:["sp","hy","cap"],rc:["sp","hy"],dwc:["sp","hy","ll"]};
+var PAGE={sp:"sp",hy:"hy",cap:"cap",ll:"sp"},NAME={sp:"Ship's particulars",hy:"Hydrostatic table",cap:"Capacity plan",ll:"Load lines"};
+function ok(k){try{if(typeof FREE!=="undefined"&&FREE)return true;
+if(k==="sp")return parseFloat($("lpp").value)>0&&parseFloat($("spD").value)>0&&parseFloat($("spLS").value)>0;
+if(k==="hy")return H.length>1;
+if(k==="cap")return[].some.call(document.querySelectorAll('#capg .card[data-g="hold"] .cpv'),function(i){return parseFloat(i.value)>0});
+if(k==="ll")return[].some.call($("llt").querySelectorAll("tr"),function(r){return parseFloat(r.querySelectorAll("input")[1].value)>0})}catch(e){return true}return true}
+function pend(){return ST.filter(function(x){return!ok(x[0])})}
+var sk=[],cur=-1,wait=false,S=document.createElement("div");S.id="suS";document.body.appendChild(S);
+function go(p){var b=document.querySelector('#drawer [data-v="'+p+'"]');if(b){b._su=1;b.click();b._su=0}}
+function close(){S.classList.remove("on");S.innerHTML=""}
+function badge(){var m=$("menuBtn");if(!m)return;var n=pend().length,e=m.querySelector(".sub");if(!n||(typeof FREE!=="undefined"&&FREE)){if(e)e.remove();return}if(!e){e=document.createElement("span");e.className="sub";m.style.position="relative";m.appendChild(e)}e.textContent=n}
+function sheet(h){S.innerHTML='<div class="sb">'+h+'</div>';S.classList.add("on")}
+function step(k){var i=ST.findIndex(function(x){return x[0]===k}),x=ST[i];cur=i;wait=false;
+ var dots=ST.map(function(_,j){return'<i class="'+(j<=i?"on":"")+'"></i>'}).join("");
+ sheet('<div class="dots">'+dots+'<span>Step '+(i+1)+' of 4</span></div><h3>'+x[1]+'</h3><p>'+x[2]+'</p><button class="p" id="suGo">'+(i==0?"Set up now":"Set up now")+'</button><button id="suLater">Set up later</button><div class="ft">You can finish setup any time from the menu. <a id="suAll">Skip all</a></div>');
+ $("suGo").onclick=function(){close();wait=true;go(PAGE[k])};
+ $("suLater").onclick=function(){sk.push(k);next()};
+ $("suAll").onclick=function(){fin()}}
+function next(){var p=pend().filter(function(x){return sk.indexOf(x[0])<0});if(p.length)step(p[0][0]);else fin()}
+function fin(){try{localStorage.setItem("qdSuDone","1")}catch(e){}wait=false;progress(true)}
+function progress(after){var p=pend();if(!p.length){close();badge();return}
+ var nx=p[0][0],rows=ST.map(function(x){var d=ok(x[0]);return'<div class="'+(d?"ok":x[0]===nx?"nx":"")+'"><b>'+(d?"✓":x[0]===nx?"›":"")+'</b><span>'+x[1]+'</span><em>'+(d?"Done":x[0]===nx?"Next":"Later")+'</em></div>'}).join("");
+ sheet('<h3>Setup progress</h3><p>'+(after?"You can use the app now. ":"")+'Pages that need missing data will ask for it first.</p><div class="ls">'+rows+'</div><button class="p" id="suCont">Continue setup</button><button id="suClose">Close, finish later</button>');
+ $("suCont").onclick=function(){sk=[];step(nx)};$("suClose").onclick=function(){close();badge()};badge()}
+window.startSetup=function(auto){if(!AUTO&&auto)return;var seen=false;try{seen=localStorage.getItem("qdSuDone")==="1"}catch(e){}if(auto&&seen)return;if(!pend().length)return;sk=[];next()};
+window.openSetup=function(){sk=[];progress(false)};window.__su={ok:ok,pend:pend,st:function(){return{wait:wait,cur:cur,sk:sk}}};
+/* gate */
+var dr=$("drawer");if(dr)dr.addEventListener("click",function(e){var b=e.target.closest("[data-v]");if(!b||b._su||!AUTO||($("tourO")&&$("tourO").classList.contains("on")))return;var need=NEED[b.dataset.v];if(!need)return;var miss=need.filter(function(k){return!ok(k)});if(!miss.length)return;
+ e.stopImmediatePropagation();e.preventDefault();var k=miss[0];
+ sheet('<h3>'+NAME[k]+' needed</h3><p>'+(b.textContent.replace(/\s+/g," ").trim())+' needs the '+NAME[k].toLowerCase()+'. Set it up first, then come back.'+(miss.length>1?' Still missing after that: '+miss.slice(1).map(function(z){return NAME[z].toLowerCase()}).join(", ")+'.':'')+'</p><button class="p" id="suG1">Set up '+NAME[k].toLowerCase()+'</button><button id="suG2">Not now</button>');
+ $("suG1").onclick=function(){close();var d=$("drawer");d&&d.classList.remove("open");go(PAGE[k])};$("suG2").onclick=close},true);
+/* menu entry + badge + auto-advance */
+var nav=document.querySelector("#drawer nav"),ab=$("aboutBtn");if(nav&&ab){var b=document.createElement("button");b.type="button";b.id="suBtn";b.textContent="🧰 Setup progress";b.onclick=function(){var d=$("drawer");d&&d.classList.remove("open");window.openSetup()};nav.insertBefore(b,ab)}
+setInterval(function(){badge();if(wait&&cur>=0&&ok(ST[cur][0])){wait=false;var p=pend().filter(function(x){return sk.indexOf(x[0])<0});if(p.length)step(p[0][0]);else fin()}},1200);
+setTimeout(badge,800)}catch(e){}})();
+</script>
 </body></html>
