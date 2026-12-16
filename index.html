@@ -495,9 +495,51 @@ html body #ds .vr .calc{min-height:28px!important;padding-top:2px!important;padd
 html body #dded td{padding-top:2px!important;padding-bottom:2px!important}
 html body #dded input{min-height:28px!important;padding-top:2px!important;padding-bottom:2px!important}
 html body #dsfig .note{padding:6px 10px!important;font-size:11px}
+
+/* menu v4 + footer names + tank sounding (Dec 2026) */
+html body #drawer nav h3{font-size:14px;letter-spacing:2.5px;color:#e6edf5;margin:0 8px 2px;text-transform:uppercase}
+html body #drawer .vnm{margin:0 8px 4px}
+html body #drawer .msec{font-size:10.5px;letter-spacing:2px;color:#7d8ea3;font-weight:700;margin:14px 8px 3px;text-transform:uppercase}
+html body #drawer nav button,html body #drawer nav .dlab{display:flex!important;align-items:center;gap:13px;width:100%;padding:8px 8px!important;margin:0!important;min-height:0!important;font-size:14.5px!important;font-weight:500;line-height:1.25;white-space:nowrap;background:none;border-radius:10px;text-align:left}
+html body #drawer nav button svg,html body #drawer nav .dlab svg{flex:none;color:#9fb0c4}
+html body #drawer nav button.on{background:#1f3a5c!important;color:#fff}html body #drawer nav button.on svg{color:#8cc8ff}
+html body #drawer nav .mhid{display:none!important}
+html body #drawer nav .dlab{justify-content:flex-start!important;text-indent:0!important}html body #drawer nav .dlab span{flex:none}
+html body #tkEd textarea{text-align:left!important}
+html body #drawer #licBox{margin:14px 4px 0!important;padding:8px 10px!important;font-size:11.5px!important;line-height:1.45}
+html body #drawer #licBox button{display:inline-flex!important;width:auto!important;padding:4px 10px!important;margin:4px auto 0!important;font-size:12.5px!important;color:#4aa8ff;font-weight:700}
+html body #tabs button span{display:block;font-size:10.5px;line-height:1.12;white-space:nowrap}
+html body #capg .cpst{display:block;width:100%;margin:3px 0 0;min-height:0!important;padding:3px 6px!important;font-size:10px!important;border-radius:999px!important;border:1px solid #2c4058!important;background:#0b1623!important;color:#4aa8ff!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body #capg .cpst.has{border-color:#2f8f5b!important;background:#12301f!important;color:#7fd6a0!important}
+html body #dded .dsb{display:none}
+#tk .tkc{display:flex;gap:5px;padding:6px 8px 4px;justify-content:space-between}
+#tk .tkc button{flex:none;border-radius:999px;padding:5px 10px;font-size:11px;min-height:0;white-space:nowrap;border:0;background:#363f50;color:#e6e9ef}
+#tk .tkc button.on{background:#29a3e0;color:#0b1624;font-weight:700}
+#tk .tkh{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 10px 2px}
+#tk .tkh label{display:block;font-size:10px;color:#9fb3c8;margin-bottom:2px}#tk .tkh input{min-height:30px;text-align:center}
+#tk .tkn{font-size:9.5px;color:#6f8399;padding:2px 10px 6px}#tk .tkn a{color:#4aa8ff;cursor:pointer}
+#tk .tkt{width:100%;table-layout:fixed}#tk .tkt th{font-size:10px}#tk .tkt th:first-child,#tk .tkt td:first-child{text-align:left}
+#tk .tkt td:first-child{font-size:11px;padding:3px 4px;line-height:1.15;word-break:break-word}
+#tk .tkt td input{min-height:28px;padding:1px 2px;text-align:center;font-size:12px}#tk .tkt td .tkd{font-size:10.5px}
+#tk .tkt .tkg{display:block;font-size:9px;color:#7d8ea3}#tk .tkt .tkg.y{color:#e0b85a}
+#tk .tkv{font-size:11px}#tk .tkw{font-size:11.5px;color:#e8a91f}#tk .tkp{font-size:10px;color:#9fb3c8}
+#tk tr.tkout .tkw{color:#ff7a6b}#tk tr.tkout .tkw::after{content:" !"}
+#tk .tkL{font-weight:700;font-size:12px;padding:6px 4px;text-align:left!important}#tk #tkTV{font-size:11px;font-weight:700}#tk #tkTW{color:#e8a91f;font-size:11.5px;font-weight:700}
+#tk .tkb{display:flex;gap:8px;padding:8px 10px}#tk .tkb .add{flex:1}
+#tkEd{position:fixed;inset:0;background:#0009;z-index:120;display:none;align-items:flex-end}#tkEd.on{display:flex}
+#tkEd .tkbx{width:100%;max-height:92vh;overflow:auto;background:#141c2b;border-radius:18px 18px 0 0;padding:12px 14px calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px #0009}
+#tkEd .tkgr{width:40px;height:4px;background:#3a4a60;border-radius:4px;margin:0 auto 10px}
+#tkEd .tkt1{display:block;font-size:15px;color:#fff}#tkEd .tkt2{font-size:11px;color:#9fb3c8;margin:2px 0 8px;line-height:1.4}
+#tkEd .seg{margin-bottom:8px}
+#tkEd textarea{width:100%;box-sizing:border-box;font:12px/1.4 ui-monospace,Menlo,monospace;background:#0b1623;color:#e6edf5;border:1px solid #2c4058;border-radius:10px;padding:8px;white-space:pre;overflow:auto}
+#tkEd .tkpv{width:100%;table-layout:fixed;font-size:11.5px;margin-top:6px}#tkEd .tkpv th{font-size:10px}
+#tkEd .tkst{font-size:11px;color:#e0b85a;margin:6px 2px}
+#tkEd .tkg2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}#tkEd .tkimp{display:flex;align-items:center;justify-content:center;cursor:pointer}
+#tkEd .p{width:100%;margin-top:6px;background:#29a3e0;color:#0b1624;font-weight:700;border-radius:12px;min-height:42px;border:0}
+#tkEd .tkg3{display:flex;gap:8px;margin-top:8px}#tkEd .tkg3 button{flex:1;background:#363f50;color:#e6e9ef;border-radius:12px;min-height:38px;border:0}#tkEd #tkDl{color:#ff8b7d}
 </style></head><body>
 <div class="bar"><button id="menuBtn" aria-label="Menu">☰</button><h1 id="ttl">QUICK DRAFT CALCULATION</h1></div>
-<div id="drawer"><div class="bk"></div><nav><h3>Menu</h3><div class="vnm" id="vnm"></div><button data-v="ds" class="on">Draft Survey</button><button data-v="sp">Ship's Particulars</button><button data-v="cap">Capacity Plan</button><button data-v="hy">Hydrostatic Table</button><button data-v="dwc">Deadweight Calculation</button><button data-v="qd">Daily Draft Calculation</button><button data-v="vp">Voyage Draft Plan</button><button data-v="trm">Trimming</button><button data-v="cd">Cargo Distribution (Fill %)</button><button data-v="rc">Remaining Cargo</button><button data-v="tl">Tools</button><div class="dsep"></div><button id="slotBtn">💾 Saved files (in app)</button><button id="bkp">⬇ Backup all data</button><button id="aboutBtn">About &amp; Privacy</button><label for="rstIn" class="dlab">⬆ Restore backup</label><input type="file" id="rstIn" style="position:absolute;opacity:0;width:1px;height:1px"></nav></div>
+<div id="drawer"><div class="bk"></div><nav><h3>Menu</h3><div class="vnm" id="vnm"></div><button data-v="ds" class="on mhid">Draft Survey</button><button data-v="sp" class="mhid">Ship's Particulars</button><button data-v="cap" class="mhid">Capacity Plan</button><button data-v="hy" class="mhid">Hydrostatic Table</button><div class="msec">Planning</div><button data-v="vp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l3 3h12l3-3"/><path d="M5 17V12h14v5"/><path d="M9 12V8h6v4"/><path d="M12 8V4"/></svg><span>Voyage Draft Plan</span></button><button data-v="dwc"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20h12l-2-11H8z"/><circle cx="12" cy="6" r="2.5"/></svg><span>Deadweight Calculation</span></button><div class="msec">Calculators</div><button data-v="qd"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M12 13v4M10 15h4"/></svg><span>Daily Draft Calculation</span></button><button data-v="trm"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l18-4"/><path d="M12 12v8"/><path d="M8 20h8"/></svg><span>Trimming</span></button><button data-v="cd"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14M15 5v14"/><path d="M3 13h6M15 11h6"/></svg><span>Cargo Distribution (Fill %)</span></button><button data-v="rc"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg><span>Remaining Cargo</span></button><button data-v="tk"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M6 13c2-1 4 1 6 0s4-1 6 0"/><path d="M10 7h4"/></svg><span>Tank Sounding</span></button><button data-v="tl"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><span>Tools</span></button><div class="msec">Data &amp; settings</div><button id="slotBtn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"/><path d="M8 4v5h7V4"/><path d="M8 20v-6h8v6"/></svg><span>Saved files</span></button><button id="bkp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Backup all data</span></button><label for="rstIn" class="dlab"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V9"/><path d="M7 14l5-5 5 5"/><path d="M5 4h14"/></svg><span>Restore backup</span></label><button id="aboutBtn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg><span>About &amp; privacy</span></button><input type="file" id="rstIn" style="position:absolute;opacity:0;width:1px;height:1px"></nav></div>
 
 <div id="qd" style="display:none">
 <div class="card"><h2>Voyage</h2><div class="grid">
@@ -638,7 +680,7 @@ Cargo = Net − Constant</code><ul><li>Deductibles = ballast, fuel, fresh water,
 <div style="text-align:center"><button type="button" class="add" id="vpClear" style="background:#64748b">Clear voyage plan</button></div>
 </div>
 
-<nav id="tabs"><button data-v="ds" class="on"><b>⚖</b>Survey</button><button data-v="sp"><b>⚓︎</b>Ship</button><button data-v="cap"><b>▤</b>Capacity</button><button data-v="hy"><b>≋</b>Hydro</button></nav>
+<nav id="tabs"><button data-v="ds" class="on"><b>⚖</b><span>Draft<br>Survey</span></button><button data-v="sp"><b>⚓︎</b><span>Ship's<br>Particulars</span></button><button data-v="cap"><b>▤</b><span>Capacity<br>Plan</span></button><button data-v="hy"><b>≋</b><span>Hydrostatic<br>Table</span></button></nav>
 <div id="cd" style="display:none">
 
 <div class="card"><h2>Cargo to load</h2>
@@ -739,6 +781,7 @@ Cargo = Net − Constant</code><ul><li>Deductibles = ballast, fuel, fresh water,
 </div>
 </div>
 
+<div id="tk" style="display:none"></div>
 <div id="cap" style="display:none">
 <div class="hint freeb2" style="padding:8px 4px 2px">Free vessel: capacity data is not shared with other pages.</div>
 <div id="capg"></div>
@@ -769,7 +812,7 @@ if(firstRun&&lsg("qdState")){try{const o=JSON.parse(lsg("qdState"));o.lr=lsg("lc
 const FREE=VCUR==="Free vessel";lss("vessels",JSON.stringify(VREG));lss("vesselAct",VCUR);document.body.classList.toggle("free",FREE);
 /* ---------- menu ---------- */
 const dr=$("drawer");$("menuBtn").onclick=()=>dr.classList.add("open");dr.querySelector(".bk").onclick=()=>dr.classList.remove("open");
-const TT={qd:"DAILY DRAFT CALCULATION",sp:"SHIP'S PARTICULARS",cap:"CAPACITY PLAN",ds:"DRAFT SURVEY",vp:"VOYAGE DRAFT PLAN",trm:"TRIMMING",cd:"CARGO DISTRIBUTION (FILL %)",dwc:"DEADWEIGHT CALCULATION",hy:"HYDROSTATIC TABLE",rc:"REMAINING CARGO / DRAFT LIMIT",tl:"TOOLS",nt:"NOTES"};
+const TT={qd:"DAILY DRAFT CALCULATION",sp:"SHIP'S PARTICULARS",cap:"CAPACITY PLAN",ds:"DRAFT SURVEY",vp:"VOYAGE DRAFT PLAN",trm:"TRIMMING",cd:"CARGO DISTRIBUTION (FILL %)",dwc:"DEADWEIGHT CALCULATION",hy:"HYDROSTATIC TABLE",rc:"REMAINING CARGO / DRAFT LIMIT",tl:"TOOLS",tk:"TANK SOUNDING",nt:"NOTES"};
 document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{dr.classList.remove("open");const v0=b.dataset.v;document.querySelectorAll("[data-v]").forEach(x=>x.classList.toggle("on",x.dataset.v===v0));for(const v in TT)$(v).style.display=v0==v?"":"none";setTitle(v0);scrollTo(0,0)});
 document.addEventListener("click",async e=>{const i=e.target.closest("input[readonly].ro");if(!i||FREE||!i.id)return;const fw=/fwcap$/.test(i.id),to=fw?"cap":"sp";if(!document.querySelector(`#drawer [data-v="${to}"]`))return;if(await askC(fw?"This value is the total fresh water tank capacity from the Capacity Plan. Open the Capacity Plan to change it?":"This value is shared from Ship's Particulars. Open Ship's Particulars to change it?"))document.querySelector(`#drawer [data-v="${to}"]`).click()});
 /* ---------- hydrostatic data ---------- */
@@ -850,7 +893,7 @@ $("libIn").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const o
 function itp(x,k,xk="d"){if(H.length<2)return null;for(let i=0;i<H.length-1;i++){const a=H[i],b=H[i+1];if(x>=a[xk]&&x<=b[xk]){if(a[k]==null||b[k]==null)return null;const t=b[xk]==a[xk]?0:(x-a[xk])/(b[xk]-a[xk]);return a[k]+t*(b[k]-a[k])}}return null}
 /* ---------- tanks ---------- */
 const G=[["Cargo holds",["Hold No. 1","Hold No. 2","Hold No. 3","Hold No. 4","Hold No. 5"],"Hold"],
-["Ballast tanks",["FPT (C)","No.1 WBT P/S","No.1 D/B WBT P/S","No.2 WBT (C)","No.2 D/B WBT P/S","No.3 WBT P/S","No.4 WBT P/S","No.5 WBT P/S","APT (C)"],"Tank"],
+["Ballast tanks",["FPT (C)","No.1 WBT P","No.1 WBT S","No.1 D/B WBT P","No.1 D/B WBT S","No.2 WBT (C)","No.2 D/B WBT P","No.2 D/B WBT S","No.3 WBT S","No.4 WBT P","No.4 WBT S","No.5 WBT P","No.5 WBT S","APT (C)"],"Tank"],
 ["Fuel oil",["No.1 FOT-P","No.1 FOT-S","No.5 FOT-P","No.5 FOT-S"],"Tank"],["Diesel oil",["No.5 DOT-P","No.5 DOT-S"],"Tank"],
 ["Gray water",["G.W.T.-P","G.W.T.-S"],"Tank"],["Fresh water",["FWT-P","FWT-S"],"Tank"]];
 var QKEY=["hold","bal","fo","do","gw","fw"],QHIDE=new Set(),QREADY=false;
@@ -1443,7 +1486,7 @@ const nx=vNames()[0];lss("vessels",JSON.stringify(vNames()));lss("vesselAct",nx)
 function renameVessel(n){n=(n||"").trim();if(!n||n===VCUR)return;if(vNames().includes(n)){askA("That name already exists.");$("spName").value=VCUR;return}save();READY=false;
 const st=lsg("qdState::"+VCUR);if(st){lss("qdState::"+n,st);try{localStorage.removeItem("qdState::"+VCUR)}catch(e){}}
 if(SH[VCUR]){SH[n]=SH[VCUR];delete SH[VCUR];lss("hydroShips",JSON.stringify(SH))}
-VREG=VREG.map(x=>x===VCUR?n:x);lss("vessels",JSON.stringify(VREG));lss("vesselAct",n);location.reload()}
+["qdTankTbl::","qdTankSnd::","qdPS::"].forEach(p=>{const v=lsg(p+VCUR);if(v!=null){lss(p+n,v);try{localStorage.removeItem(p+VCUR)}catch(e){}}});VREG=VREG.map(x=>x===VCUR?n:x);lss("vessels",JSON.stringify(VREG));lss("vesselAct",n);location.reload()}
 $("vsRen").onclick=async()=>{const v=await askP("Rename vessel",VCUR);if(v!=null)renameVessel(v)};$("spName").onchange=()=>renameVessel($("spName").value);
 const SYNC={spL:["lpp","dL","vL","trL","cdL"],spLS:["dls","llLS","cdLS"],spCon:["dcon","dwcon","cdCon"],spKeel:["dkeel"]};
 function shipPush(){if(FREE)return;for(const k in SYNC)SYNC[k].forEach(id=>{$(id).value=$(k).value});$("qdShip").value=VCUR}
@@ -1790,9 +1833,9 @@ function rptDownload(pg){const html=`<!doctype html><html><head><meta charset="u
 const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([html],{type:"text/html"}));a.download=`${PGN[pg].replace(/[^A-Za-z0-9]+/g,"-")}-${VCUR.replace(/[^A-Za-z0-9]+/g,"-")}-${new Date().toISOString().slice(0,10)}.html`;document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),500)}
 // backup reminder (shown on the menu button)
 (()=>{try{const lb=+lsg("lastBackup")||0,now=Date.now(),has=recs().length>0||Object.keys(localStorage).some(k=>k.startsWith("qdState"));
-if(has&&now-lb>=14*864e5){$("bkp").innerHTML='⬇ Backup all data <b style="color:#e8a91f">· due</b>'}}catch(e){}})();
-const bk=()=>{const k=["vessels","vesselAct","hydroShips","hydroAct","notesData","notesVer","saveSlots"];try{for(let i=0;i<localStorage.length;i++){const n=localStorage.key(i);if(n.startsWith("qdState")||n.startsWith("qdRec"))k.push(n)}}catch(e){}return k};
-$("bkp").onclick=()=>{const o={};bk().forEach(k=>{try{const v=localStorage.getItem(k);if(v!=null)o[k]=v}catch(e){}});const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(o)],{type:"application/json"}));a.download="draft-calculator-backup.json";a.click();lss("lastBackup",String(Date.now()));$("bkp").textContent="⬇ Backup all data"};
+if(has&&now-lb>=14*864e5){$("bkp").innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Backup all data <b style="color:#e8a91f">· due</b></span>'}}catch(e){}})();
+const bk=()=>{const k=["vessels","vesselAct","hydroShips","hydroAct","notesData","notesVer","saveSlots"];try{for(let i=0;i<localStorage.length;i++){const n=localStorage.key(i);if(n.startsWith("qdState")||n.startsWith("qdRec")||n.startsWith("qdTank")||n.startsWith("qdPS"))k.push(n)}}catch(e){}return k};
+$("bkp").onclick=()=>{const o={};bk().forEach(k=>{try{const v=localStorage.getItem(k);if(v!=null)o[k]=v}catch(e){}});const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(o)],{type:"application/json"}));a.download="draft-calculator-backup.json";a.click();lss("lastBackup",String(Date.now()));$("bkp").innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Backup all data</span>'};
 $("rstIn").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(!await askC("Replace the data on this device with this backup?"))return;READY=false;Object.keys(o).forEach(k=>{if(/^(qdState|qdRec|vessels|vesselAct|hydro|notes|saveSlots)/.test(k))localStorage.setItem(k,o[k])});location.reload()}catch(err){askA("Could not read the backup file")}};
 const KEY="qdState::"+VCUR;let READY=false;
 
@@ -1843,6 +1886,96 @@ const APPV="1.0.0";
 $("aboutBtn").onclick=()=>{dr.classList.remove("open");pgOpen("About",`<div class="abt"><h4>Quick Draft Calculator</h4><p>Version ${APPV}. A set of calculators for ship officers: quick draft, draft survey, voyage draft plan, deadweight, trimming, cargo distribution and ship's particulars with a hydrostatic table.</p><h4>Important</h4><p>This is a planning and cross-check tool. It does not replace the ship's approved loading instrument, the class-approved stability software, the stability booklet, or the judgement of the Master and the officers. Check the results against the ship's own data before relying on them. The results depend on the data you enter, including the hydrostatic table.</p><h4>Privacy</h4><p>All entries, vessels, tables, notes and records are kept only on this device. The app has no account, no advertising, no tracking and sends no data anywhere. A backup file is made only when you tap Backup. Clearing the app data or uninstalling the app removes your data, so make a backup regularly.</p><h4>Licence</h4><p>The app is free to use for 30 days. After that a single one-time payment unlocks it for good. There is no subscription. Payment is handled by Google Play; the app never sees your card or account details.</p><h4>Units</h4><p>Metres, tonnes, nautical miles, knots and degrees Celsius. Mid G: − forward, + aft of midship. Trim: + by the stern. ZD: east −, west +.</p></div>`,false)};
 ["sp","qd","ds","vp","trm","cd","dwc","cap","rc","tl"].forEach(i=>{const e=$(i);if(e)e.classList.add("col2")});
 qdLink();vpLink();restore();document.querySelectorAll("#groups tbody tr").forEach(tr=>{const w=tr.querySelector(".w");if(w&&(w.value===""||+w.value===0)){if(tr.dataset.tid)QHIDE.add(tr.dataset.tid);tr.remove()}});QREADY=true;READY=true;
+/* ---------- tank sounding (Dec 2026) ---------- */
+function psSplit(){if(lsg("qdPS::"+VCUR)==="1")return;let n=0;
+document.querySelectorAll('#capg .card:not([data-g="hold"]) tbody tr').forEach(r=>{const nm=r.querySelector(".cpn"),m=nm.value.match(/^(.*?)\s*P\s*\/\s*S\s*$/i);if(!m)return;
+const inp=[...r.querySelectorAll("input")],v=inp.map(i=>i.value),base=m[1].trim();r.insertAdjacentHTML("afterend",capRow(base+" S"));const si=[...r.nextElementSibling.querySelectorAll("input")];
+nm.value=base+" P";const q=parseFloat(v[1]);if(q>0){inp[1].value=si[1].value=(q/2).toFixed(1)}si[2].value=v[2];si[3].value=v[3];inp[4].value="";n++});
+lss("qdPS::"+VCUR,"1");if(n){syncG(null);calc();save()}}
+psSplit();
+(function(){
+const TKG=[["bal","Ballast","Ballast water"],["fo","Fuel oil","Fuel oil"],["do","Diesel","Diesel oil"],["fw","FW","Fresh water"],["gw","Others","Other"]];
+const KT="qdTankTbl::"+VCUR,KS="qdTankSnd::"+VCUR;
+const rd=k=>{try{return JSON.parse(lsg(k)||"{}")||{}}catch(e){return{}}};
+let TBL=rd(KT),SND=rd(KS);SND.t=SND.t||{};SND.tr=SND.tr||{};SND.li=SND.li||{};SND.c=SND.c||"bal";
+const svT=()=>lss(KT,JSON.stringify(TBL)),svS=()=>lss(KS,JSON.stringify(SND));
+const nm=s=>{s=String(s==null?"":s).trim();if(s==="")return NaN;s=s.includes(".")?s.replace(/,/g,""):s.replace(",",".");return parseFloat(s)};
+const ip=(xs,ys,x)=>{const n=xs.length;if(!n)return NaN;if(n==1||x<=xs[0])return ys[0];if(x>=xs[n-1])return ys[n-1];let i=1;while(xs[i]<x)i++;const a=xs[i-1],b=xs[i];return ys[i-1]+(ys[i]-ys[i-1])*(x-a)/(b-a)};
+function vol(t,s,trim,list){let c=0;if(t.lc&&t.lc.an&&t.lc.an.length&&list){const xs=t.lc.rows.map(r=>r[0]),cs=t.lc.an.map((_,j)=>ip(xs,t.lc.rows.map(r=>r[j+1]),s));c=ip(t.lc.an,cs,list)/100}
+const s2=s+c,xs=t.rows.map(r=>r[0]),vs=t.tr.map((_,j)=>ip(xs,t.rows.map(r=>r[j+1]),s2));return{v:ip(t.tr,vs,trim||0),out:s2>xs[xs.length-1]+1e-9||s2<xs[0]-1e-9,c}}
+window.__tkVol=vol;
+function parse(txt,lab){const L=String(txt||"").split(/\r?\n/).map(l=>l.trim()).filter(Boolean);if(!L.length)return{err:"Paste or import the table first."};
+const dl=L.some(l=>l.includes("\t"))?"\t":L.some(l=>l.includes(";"))?";":L.some(l=>l.includes(","))?",":/\s+/;
+let rows=L.map(l=>l.split(dl).map(x=>x.trim()).filter(x=>x!==""));let hd=null;
+if(rows[0].some(c=>isNaN(nm(c)))){hd=rows.shift()}
+rows=rows.map(r=>r.map(nm)).filter(r=>r.length>1&&r.every(x=>!isNaN(x)));if(rows.length<2)return{err:"Need at least 2 rows of numbers."};
+const nc=Math.min(...rows.map(r=>r.length))-1;let tr;
+if(hd){tr=hd.slice(1,1+nc).map(x=>nm(String(x).replace(/[^0-9.,+\-]/g,"")));if(tr.length<nc||tr.some(isNaN)){if(nc==1)tr=[0];else return{err:"The header row needs the "+lab+" of each column, e.g. Sounding, 0, 1.0, 2.0"}}}
+else{if(nc==1)tr=[0];else return{err:"Add a header row with the "+lab+" of each column, e.g. Sounding, 0, 1.0, 2.0"}}
+const ord=tr.map((x,i)=>i).sort((a,b)=>tr[a]-tr[b]);rows.sort((a,b)=>a[0]-b[0]);
+return{tr:ord.map(i=>tr[i]),rows:rows.map(r=>[r[0],...ord.map(i=>r[i+1])])}}
+const caps=g=>[...document.querySelectorAll(`#capg .card[data-g="${g}"] tbody tr`)].map(r=>({tid:r.dataset.tid,n:r.querySelector(".cpn").value.trim()||"Tank",cv:parseFloat(r.querySelector(".cpv").value)||0}));
+function dsTrim(){const e=document.querySelector('[data-k="ds_trim"]');let v=e?nm(e.textContent.replace(/[^0-9.\-]/g,"")):NaN;if(isNaN(v)){const m=(x,y)=>{const a=nm($(x).value),b=nm($(y).value);return isNaN(a)?b:isNaN(b)?a:(a+b)/2},f=m("dfp","dfs"),a=m("dap","das");v=isNaN(f)||isNaN(a)?0:a-f}return v}
+function dsList(){const p=nm($("dmp").value),s=nm($("dms").value),B=nm($("spB").value);if(isNaN(p)||isNaN(s)||!(B>0))return 0;return Math.atan((s-p)/B)*180/Math.PI}
+const tl=g=>{const a=nm(SND.tr[g]),b=nm(SND.li[g]);return{tr:isNaN(a)?dsTrim():a,li:isNaN(b)?dsList():b}};
+const f1=x=>(Math.round(x*10)/10).toFixed(1);
+function rowV(g,t,d0,T){const st=SND.t[t.tid]||{},tb=TBL[t.tid],x=nm(st.s),d=nm(st.d)>0?nm(st.d):d0;let v=NaN,out=false;
+if(!isNaN(x)){if(tb){const r=vol(tb,x,T.tr,T.li);v=r.v;out=r.out}else v=x}return{v,w:v*d,out,tb}}
+function totals(g){const T=tl(g),d0=capDen(g);let v=0,w=0,n=0;caps(g).forEach(t=>{const r=rowV(g,t,d0,T);if(!isNaN(r.v)){v+=r.v;w+=r.w;n++}});return{v,w,n}}
+const P=$("tk");
+function render(){const g=SND.c,T=tl(g),d0=capDen(g),ts=caps(g),lab=TKG.find(x=>x[0]==g);
+P.innerHTML=`<div class="card tcol"><h2>Tank Sounding</h2><div class="tkc">${TKG.map(x=>`<button type="button" data-c="${x[0]}" class="${x[0]==g?"on":""}">${x[1]}</button>`).join("")}</div>
+<div class="tkh"><div><label>Trim (m) · + by stern</label><span class="sgn"><button type="button" class="pm" tabindex="-1">±</button><input id="tkTr" type="text" inputmode="decimal" class="nosave" value="${esc(SND.tr[g]||"")}" placeholder="${dsTrim().toFixed(2)}"></span></div><div><label>List (°) · + to stbd</label><span class="sgn"><button type="button" class="pm" tabindex="-1">±</button><input id="tkLi" type="text" inputmode="decimal" class="nosave" value="${esc(SND.li[g]||"")}" placeholder="${dsList().toFixed(1)}"></span></div></div>
+<div class="tkn">Blank = from Draft Survey (${dsTrim().toFixed(2)} m, ${dsList().toFixed(1)}°) · <a id="tkRs">↺ reset</a></div>
+<table class="t tkt"><colgroup><col style="width:31%"><col style="width:19%"><col style="width:16%"><col style="width:13%"><col style="width:13%"><col style="width:8%"></colgroup><thead><tr><th>Tank</th><th>Sounding m / m³</th><th>Density</th><th>m³</th><th>t</th><th>%</th></tr></thead><tbody>
+${ts.length?ts.map(t=>{const st=SND.t[t.tid]||{},tb=TBL[t.tid];return `<tr data-tid="${t.tid}"><td>${esc(t.n)}${tb?(tb.u?'<small class="tkg">ullage table</small>':""):'<small class="tkg y">no table · m³ typed</small>'}</td><td><input class="tks nosave" type="text" inputmode="decimal" value="${esc(st.s||"")}" placeholder="${tb?(tb.u?"ullage":"m"):"m³"}"></td><td><input class="tkd nosave" type="text" inputmode="decimal" value="${esc(st.d||"")}" placeholder="${d0}"></td><td class="c tkv"></td><td class="c tkw"></td><td class="c tkp"></td></tr>`}).join(""):`<tr><td colspan="6" class="c" style="padding:12px;color:var(--mut)">No tanks in this group. Add them on the Capacity Plan.</td></tr>`}
+</tbody><tfoot><tr><td colspan="3" class="tkL">Total ${esc(lab[2].toLowerCase())}</td><td class="c" id="tkTV"></td><td class="c" id="tkTW"></td><td></td></tr></tfoot></table>
+<div class="tkb"><button type="button" class="add sm" id="tkSend">→ Send to Draft Survey</button><button type="button" class="add sm" id="tkClr">Clear soundings</button></div>
+<div class="hint">Tanks and Port/Stbd rows come from the Capacity Plan. Each tank's volume is read from its sounding table at this trim and list (set the table with "+ Sounding table" on the Capacity Plan). A tank without a table takes the volume typed in. Weight = m³ × density.</div></div>`;upd()}
+function upd(){const g=SND.c,T=tl(g),d0=capDen(g),ts=caps(g);ts.forEach(t=>{const tr=P.querySelector(`tr[data-tid="${t.tid}"]`);if(!tr)return;const r=rowV(g,t,d0,T),ok=!isNaN(r.v);
+tr.querySelector(".tkv").textContent=ok&&r.tb?f1(r.v):r.tb||!ok?"":"—";tr.querySelector(".tkw").textContent=ok?f1(r.w):"";tr.querySelector(".tkp").textContent=ok&&t.cv>0?Math.round(r.v/t.cv*100)+"%":"";tr.classList.toggle("tkout",r.out);tr.querySelector(".tkw").title=r.out?"Outside the table range":""});
+const s=totals(g);$("tkTV").textContent=s.n?f1(s.v):"";$("tkTW").textContent=s.n?f1(s.w)+" t":""}
+P.addEventListener("click",async e=>{const c=e.target.closest("[data-c]");if(c){SND.c=c.dataset.c;svS();render();return}
+if(e.target.id=="tkRs"){delete SND.tr[SND.c];delete SND.li[SND.c];svS();render();return}
+if(e.target.id=="tkClr"){if(!await askC("Clear the soundings of this group?"))return;caps(SND.c).forEach(t=>{if(SND.t[t.tid])delete SND.t[t.tid].s});svS();render();return}
+if(e.target.id=="tkSend"){const out=[];TKG.forEach(([g,,dn])=>{const s=totals(g);if(!s.n)return;let tr=[...$("dded").querySelectorAll("tr")].find(r=>{const i=r.querySelector("input");return i&&i.value.trim().toLowerCase()==dn.toLowerCase()});
+if(!tr){$("dded").insertAdjacentHTML("beforeend",dedRow(dn));tr=$("dded").lastElementChild}const w=tr.querySelector(".dw");w.value=f1(s.w);w.dispatchEvent(new Event("input",{bubbles:true}));out.push(dn+" "+f1(s.w)+" t")});
+if(!out.length){askA("Enter soundings first.");return}calc();save();askA("Sent to Draft Survey deductibles: "+out.join(", ")+".");return}});
+P.addEventListener("input",e=>{const i=e.target;if(i.id=="tkTr"){SND.tr[SND.c]=i.value}else if(i.id=="tkLi"){SND.li[SND.c]=i.value}else{const tr=i.closest("tr[data-tid]");if(!tr)return;const o=SND.t[tr.dataset.tid]=SND.t[tr.dataset.tid]||{};if(i.classList.contains("tks"))o.s=i.value;else if(i.classList.contains("tkd"))o.d=i.value}svS();upd()});
+document.querySelectorAll('[data-v="tk"]').forEach(b=>b.addEventListener("click",()=>render()));
+/* capacity plan buttons + editor */
+function btns(){document.querySelectorAll('#capg .card:not([data-g="hold"]) tbody tr').forEach(r=>{let b=r.querySelector(".cpst");if(!b){r.querySelector("td").insertAdjacentHTML("beforeend",'<button type="button" class="cpst"></button>');b=r.querySelector(".cpst")}const t=TBL[r.dataset.tid];b.classList.toggle("has",!!t);b.textContent=t?"▦ Table · "+t.rows.length+" rows ✓":"+ Sounding table"})}
+window.tkBtns=btns;btns();new MutationObserver(()=>{clearTimeout(btns.q);btns.q=setTimeout(btns,50)}).observe($("capg"),{childList:true,subtree:true});
+const E=document.createElement("div");E.id="tkEd";document.body.appendChild(E);let ED=null;
+function prev(p,lab){if(!p||p.err)return`<div class="tkst">${p?esc(p.err):""}</div>`;const sh=p.rows.slice(0,6);return`<table class="t tkpv"><thead><tr><th>${lab}</th>${p.tr.map(x=>`<th>${ED.k=="lc"?"List ":"Trim "}${x>0?"+":""}${x}</th>`).join("")}</tr></thead><tbody>${sh.map(r=>`<tr>${r.map(v=>`<td class="c">${v}</td>`).join("")}</tr>`).join("")}${p.rows.length>6?`<tr><td class="c" colspan="${p.tr.length+1}" style="color:var(--mut)">… ${p.rows.length-6} more rows</td></tr>`:""}</tbody></table>`}
+function toText(t){return t?[["Sounding",...t.tr].join("\t"),...t.rows.map(r=>r.join("\t"))].join("\n"):""}
+function edit(tid){const r=document.querySelector(`#capg tr[data-tid="${tid}"]`);if(!r)return;const t=TBL[tid];
+ED={tid,u:t?t.u:0,k:"m",txt:toText(t),lct:t&&t.lc?toText({tr:t.lc.an,rows:t.lc.rows}):"",lco:!!(t&&t.lc)};const name=r.querySelector(".cpn").value||"Tank";
+E.innerHTML=`<div class="tkbx"><div class="tkgr"></div><b class="tkt1">Sounding table · ${esc(name)}</b><div class="tkt2">From the ship's tank calibration book</div>
+<div class="seg" id="tkU"><button type="button" data-u="0" class="${ED.u?"":"on"}">Sounding</button><button type="button" data-u="1" class="${ED.u?"on":""}">Ullage</button></div>
+<textarea id="tkTx" rows="5" placeholder="Paste from Excel, one row per line:&#10;Sounding  0.0   1.0   2.0   (trims)&#10;0.00      0.0   0.0   0.0&#10;0.20      8.4   7.9   7.2">${esc(ED.txt)}</textarea>
+<div id="tkPv"></div>
+<div class="tkg2"><button type="button" class="add sm" id="tkPs">📋 Paste</button><label class="add sm tkimp">📄 Import CSV<input type="file" id="tkF" accept=".csv,.txt,text/csv,text/plain" hidden></label><button type="button" class="add sm" id="tkAdT">+ Trim column</button><button type="button" class="add sm" id="tkLc">${ED.lco?"− List correction":"+ List correction"}</button></div>
+<div id="tkLcW" ${ED.lco?"":"hidden"}><div class="tkt2" style="margin:8px 0 4px">List correction to sounding (cm). Header: list angles, + = to stbd.</div><textarea id="tkLx" rows="3" placeholder="Sounding  -2  -1  1  2&#10;0.50      3   1.5  -1.5  -3">${esc(ED.lct)}</textarea><div id="tkLp"></div></div>
+<div class="tkt2" style="margin:8px 2px">The first column is the sounding (or ullage); the other columns are the volume (m³) at each trim in the header. Values in between are interpolated.</div>
+<button type="button" class="p" id="tkSv">Save table</button><div class="tkg3">${t?'<button type="button" id="tkDl">Delete table</button>':""}<button type="button" id="tkCx">Cancel</button></div></div>`;
+E.classList.add("on");pv()}
+function pv(){ED.txt=$("tkTx").value;const lab=ED.u?"Ullage m":"Sounding m";ED.p=ED.txt.trim()?parse(ED.txt,"trim"):null;$("tkPv").innerHTML=prev(ED.p,lab);
+if(ED.lco){const k=ED.k;ED.k="lc";ED.lp=$("tkLx").value.trim()?parse($("tkLx").value,"list angle"):null;$("tkLp").innerHTML=prev(ED.lp,lab);ED.k=k}}
+E.addEventListener("input",e=>{if(e.target.id=="tkTx"||e.target.id=="tkLx")pv()});
+E.addEventListener("change",e=>{if(e.target.id!="tkF")return;const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{$("tkTx").value=String(r.result);pv()};r.readAsText(f);e.target.value=""});
+E.addEventListener("click",async e=>{const id=e.target.id;if(e.target===E||id=="tkCx"){E.classList.remove("on");return}
+const u=e.target.closest("[data-u]");if(u){ED.u=+u.dataset.u;E.querySelectorAll("#tkU button").forEach(b=>b.classList.toggle("on",b===u));pv();return}
+if(id=="tkPs"){try{const t=await navigator.clipboard.readText();if(t){$("tkTx").value=t;pv();return}}catch(_){}$("tkTx").focus();askA("Long-press the box and choose Paste.");return}
+if(id=="tkAdT"){const tx=$("tkTx");const L=tx.value.split(/\r?\n/);if(!L[0]||!isNaN(nm(L[0].split(/\t|;|,|\s+/)[0]))){L.unshift("Sounding\t0")}L[0]+="\t"+(L[0].split("\t").length-1)+".0";tx.value=L.join("\n");pv();tx.focus();return}
+if(id=="tkLc"){ED.lco=!ED.lco;$("tkLcW").hidden=!ED.lco;e.target.textContent=ED.lco?"− List correction":"+ List correction";pv();return}
+if(id=="tkDl"){if(!await askC("Delete the sounding table of this tank?"))return;delete TBL[ED.tid];svT();btns();E.classList.remove("on");return}
+if(id=="tkSv"){pv();if(!ED.p||ED.p.err){askA(ED.p?ED.p.err:"Paste or import the table first.");return}const t={u:ED.u,tr:ED.p.tr,rows:ED.p.rows};
+if(ED.lco&&ED.lp){if(ED.lp.err){askA("List correction: "+ED.lp.err);return}t.lc={an:ED.lp.tr,rows:ED.lp.rows}}TBL[ED.tid]=t;svT();btns();E.classList.remove("on")}});
+$("capg").addEventListener("click",e=>{const b=e.target.closest(".cpst");if(b){e.stopPropagation();edit(b.closest("tr").dataset.tid)}},true);
+window.__tk={TBL:()=>TBL,SND:()=>SND,totals,render,parse,has:()=>Object.keys(TBL).length>0,edit};
+})();
+
 
 /* ---- v3: auto-fit values, swipe survey type, load-line order ---- */
 (function(){const SEL=".tile input:not([type=checkbox]):not([type=radio]):not([type=hidden]),.tile .calc,.vr .calc,.cmp .calc,.cmp input,#capg td input,#llt td input,#groups td .calc,#groups td input,#cd td input,#cd td .calc,#gw,#gf,#ga";let q=0;
@@ -1943,7 +2076,7 @@ function end(){O.classList.remove("on");clr();var first=false;try{first=localSto
 C.querySelector(".nx").onclick=function(){if(i>=S.length-1){end();var d=document.querySelector('#drawer [data-v="ds"]');d&&d.click()}else go(i+1)};
 C.querySelector(".bk").onclick=function(){go(i-1)};C.querySelector(".sk").onclick=end;
 window.startTour=function(){var d=$("drawer");d&&d.classList.remove("open");go(0)};
-var nav=document.querySelector("#drawer nav"),ab=$("aboutBtn");if(nav&&ab){var b=document.createElement("button");b.type="button";b.id="tourBtn";b.textContent="📖 Take the tour";b.onclick=window.startTour;nav.insertBefore(b,ab)}
+var nav=document.querySelector("#drawer nav"),ab=$("aboutBtn");if(nav&&ab){var b=document.createElement("button");b.type="button";b.id="tourBtn";b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.7c0 1.7-2.4 2.1-2.4 3.6"/><path d="M12 17h.01"/></svg><span>Tutorial</span>';b.onclick=window.startTour;nav.insertBefore(b,ab)}
 var seen=false;try{seen=localStorage.getItem("qdTour")==="1"}catch(e){}
 if(!seen&&!navigator.webdriver)setTimeout(function(){var w=$("licWall");if(w&&w.classList.contains("on"))return;go(0)},1800);
 })();</script>
@@ -1995,7 +2128,7 @@ async function buy(){msg("");var s=await svc();if(!s){msg("To unlock, open the a
   if(tok)await s.acknowledge(tok,"onetime");await res.complete("success");st.paid=true;sv();ui();msg("")}
  catch(e){msg(e&&e.name==="AbortError"?"Purchase cancelled.":"The purchase did not complete. You have not been charged.")}}
 $("licBuy").onclick=buy;$("licRestore").onclick=function(){verify(false)};$("licBk").onclick=function(){var b=$("bkp");if(b)b.click()};
-var nav=document.querySelector("#drawer nav"),ds=nav&&nav.querySelector(".dsep");if(nav){var b=document.createElement("div");b.id="licBox";nav.insertBefore(b,ds||nav.firstChild)}
+var nav=document.querySelector("#drawer nav"),ds=nav&&nav.querySelector(".dsep");if(nav){var b=document.createElement("div");b.id="licBox";nav.appendChild(b)}
 
 ui();getPrice();verify(true);
 document.addEventListener("visibilitychange",function(){if(!document.hidden){ui();verify(true)}});setInterval(ui,6e4);
@@ -2004,15 +2137,16 @@ window.__lic=function(){return{start:st.start,paid:!!st.paid,left:left()}};
 /* ---------- first-time setup prompts + "set up first" gate ---------- */
 (function(){try{
 var $=function(i){return document.getElementById(i)},AUTO=!navigator.webdriver;
-var ST=[["sp","Ship's particulars","Name, LPP, depth, lightship and constant.","Ship's particulars"],["hy","Hydrostatic table","Import the ship's table (Excel / CSV) or type the rows. Every page reads displacement, TPC, MTC and LCF from it.","Import or enter table"],["cap","Capacity plan","Enter each hold and tank: volume and Mid G (− forward, + aft). Daily Draft, Voyage Plan and Cargo Distribution use them.","Enter holds and tanks"],["ll","Load lines","Enter the maximum draft of each load line (on the Ship's particulars page). Deadweight uses them.","Enter load line drafts"]];
+var ST=[["sp","Ship's particulars","Name, LPP, depth, lightship and constant.","Ship's particulars"],["hy","Hydrostatic table","Import the ship's table (Excel / CSV) or type the rows. Every page reads displacement, TPC, MTC and LCF from it.","Import or enter table"],["cap","Capacity plan","Enter each hold and tank: volume and Mid G (− forward, + aft). Daily Draft, Voyage Plan and Cargo Distribution use them.","Enter holds and tanks"],["ll","Load lines","Enter the maximum draft of each load line (on the Ship's particulars page). Deadweight uses them.","Enter load line drafts"],["tk","Tank tables","Sounding tables for your ballast, fuel, diesel and fresh water tanks (Capacity Plan → + Sounding table). Only Tank Sounding uses them. A tank without a table still takes a volume typed in.","Add sounding tables"]];
 var NEED={ds:["sp","hy"],qd:["sp","hy"],vp:["sp","hy","cap"],trm:["sp","hy"],cd:["sp","hy","cap"],rc:["sp","hy"],dwc:["sp","hy","ll"]};
-var PAGE={sp:"sp",hy:"hy",cap:"cap",ll:"sp"},NAME={sp:"Ship's particulars",hy:"Hydrostatic table",cap:"Capacity plan",ll:"Load lines"};
+var PAGE={sp:"sp",hy:"hy",cap:"cap",ll:"sp",tk:"cap"},NAME={sp:"Ship's particulars",hy:"Hydrostatic table",cap:"Capacity plan",ll:"Load lines",tk:"Tank tables"};
 function ok(k){try{if(typeof FREE!=="undefined"&&FREE)return true;
 if(k==="sp")return parseFloat($("lpp").value)>0&&parseFloat($("spD").value)>0&&parseFloat($("spLS").value)>0;
 if(k==="hy")return H.length>1;
+if(k==="tk")return!!(window.__tk&&window.__tk.has());
 if(k==="cap")return[].some.call(document.querySelectorAll('#capg .card[data-g="hold"] .cpv'),function(i){return parseFloat(i.value)>0});
 if(k==="ll")return[].some.call($("llt").querySelectorAll("tr"),function(r){return parseFloat(r.querySelectorAll("input")[1].value)>0})}catch(e){return true}return true}
-function pend(){return ST.filter(function(x){return!ok(x[0])})}
+function pend(all){return ST.filter(function(x){return(all||x[0]!=="tk")&&!ok(x[0])})}
 var sk=[],cur=-1,wait=false,S=document.createElement("div");S.id="suS";document.body.appendChild(S);
 function go(p){var b=document.querySelector('#drawer [data-v="'+p+'"]');if(b){b._su=1;b.click();b._su=0}}
 function close(){S.classList.remove("on");S.innerHTML=""}
@@ -2020,14 +2154,14 @@ function badge(){var m=$("menuBtn");if(!m)return;var n=pend().length,e=m.querySe
 function sheet(h){S.innerHTML='<div class="sb">'+h+'</div>';S.classList.add("on")}
 function step(k){var i=ST.findIndex(function(x){return x[0]===k}),x=ST[i];cur=i;wait=false;
  var dots=ST.map(function(_,j){return'<i class="'+(j<=i?"on":"")+'"></i>'}).join("");
- sheet('<div class="dots">'+dots+'<span>Step '+(i+1)+' of 4</span></div><h3>'+x[1]+'</h3><p>'+x[2]+'</p><button class="p" id="suGo">'+(i==0?"Set up now":"Set up now")+'</button><button id="suLater">Set up later</button><div class="ft">You can finish setup any time from the menu. <a id="suAll">Skip all</a></div>');
+ sheet('<div class="dots">'+dots+'<span>Step '+(i+1)+' of '+ST.length+(k==="tk"?" · optional":"")+'</span></div><h3>'+x[1]+'</h3><p>'+x[2]+'</p><button class="p" id="suGo">'+(i==0?"Set up now":"Set up now")+'</button><button id="suLater">Set up later</button><div class="ft">You can finish setup any time from the menu. <a id="suAll">Skip all</a></div>');
  $("suGo").onclick=function(){close();wait=true;go(PAGE[k])};
  $("suLater").onclick=function(){sk.push(k);next()};
  $("suAll").onclick=function(){fin()}}
-function next(){var p=pend().filter(function(x){return sk.indexOf(x[0])<0});if(p.length)step(p[0][0]);else fin()}
+function next(){var p=pend(true).filter(function(x){return sk.indexOf(x[0])<0});if(p.length)step(p[0][0]);else fin()}
 function fin(){try{localStorage.setItem("qdSuDone","1")}catch(e){}wait=false;progress(true)}
-function progress(after){var p=pend();if(!p.length){close();badge();return}
- var nx=p[0][0],rows=ST.map(function(x){var d=ok(x[0]);return'<div class="'+(d?"ok":x[0]===nx?"nx":"")+'"><b>'+(d?"✓":x[0]===nx?"›":"")+'</b><span>'+x[1]+'</span><em>'+(d?"Done":x[0]===nx?"Next":"Later")+'</em></div>'}).join("");
+function progress(after){var p=pend(!after);if(!p.length){close();badge();return}
+ var nx=p[0][0],rows=ST.map(function(x){var d=ok(x[0]),o=x[0]==="tk";return'<div class="'+(d?"ok":x[0]===nx?"nx":"")+'"><b>'+(d?"✓":x[0]===nx?"›":"")+'</b><span>'+x[1]+'</span><em>'+(d?"Done":x[0]===nx?"Next":o?"Optional":"Later")+'</em></div>'}).join("");
  sheet('<h3>Setup progress</h3><p>'+(after?"You can use the app now. ":"")+'Pages that need missing data will ask for it first.</p><div class="ls">'+rows+'</div><button class="p" id="suCont">Continue setup</button><button id="suClose">Close, finish later</button>');
  $("suCont").onclick=function(){sk=[];step(nx)};$("suClose").onclick=function(){close();badge()};badge()}
 window.startSetup=function(auto){if(!AUTO&&auto)return;var seen=false;try{seen=localStorage.getItem("qdSuDone")==="1"}catch(e){}if(auto&&seen)return;if(!pend().length)return;sk=[];next()};
@@ -2038,7 +2172,7 @@ var dr=$("drawer");if(dr)dr.addEventListener("click",function(e){var b=e.target.
  sheet('<h3>'+NAME[k]+' needed</h3><p>'+(b.textContent.replace(/\s+/g," ").trim())+' needs the '+NAME[k].toLowerCase()+'. Set it up first, then come back.'+(miss.length>1?' Still missing after that: '+miss.slice(1).map(function(z){return NAME[z].toLowerCase()}).join(", ")+'.':'')+'</p><button class="p" id="suG1">Set up '+NAME[k].toLowerCase()+'</button><button id="suG2">Not now</button>');
  $("suG1").onclick=function(){close();var d=$("drawer");d&&d.classList.remove("open");go(PAGE[k])};$("suG2").onclick=close},true);
 /* menu entry + badge + auto-advance */
-var nav=document.querySelector("#drawer nav"),ab=$("aboutBtn");if(nav&&ab){var b=document.createElement("button");b.type="button";b.id="suBtn";b.textContent="🧰 Setup progress";b.onclick=function(){var d=$("drawer");d&&d.classList.remove("open");window.openSetup()};nav.insertBefore(b,ab)}
+var nav=document.querySelector("#drawer nav"),ab=$("aboutBtn");if(nav&&ab){var b=document.createElement("button");b.type="button";b.id="suBtn";b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M9 12l2 2 4-4"/></svg><span>Setup progress</span>';b.onclick=function(){var d=$("drawer");d&&d.classList.remove("open");window.openSetup()};nav.insertBefore(b,ab)}
 setInterval(function(){badge();if(wait&&cur>=0&&ok(ST[cur][0])){wait=false;var p=pend().filter(function(x){return sk.indexOf(x[0])<0});if(p.length)step(p[0][0]);else fin()}},1200);
 setTimeout(badge,800)}catch(e){}})();
 </script>
