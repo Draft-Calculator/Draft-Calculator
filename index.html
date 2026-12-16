@@ -1950,7 +1950,10 @@ if(!seen&&!navigator.webdriver)setTimeout(function(){var w=$("licWall");if(w&&w.
 <script>(function(){
 var SKU="lifetime_unlock",TRIAL=30,DAY=864e5,K="qdLic",st={},$=function(i){return document.getElementById(i)};
 try{st=JSON.parse(localStorage.getItem(K)||"{}")||{}}catch(e){st={}}
-var now=Math.max(Date.now(),st.last||0);if(!st.start)st.start=now;st.last=now;sv();
+var now=Math.max(Date.now(),st.last||0);if(!st.start)st.start=now;
+/* one-time fresh 30-day trial for testers: installs that started before 16 Dec 2026 (Manila) restart from the day they open this version */
+if(!st.rs&&st.start<Date.UTC(2026,11,15,16)){st.start=Date.now();now=st.start;st.rs=1}
+st.last=now;sv();
 function sv(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
 function left(){now=Math.max(Date.now(),st.last||0);st.last=now;return Math.ceil((st.start+TRIAL*DAY-now)/DAY)}
 function msg(t){$("licMsg").textContent=t||""}
