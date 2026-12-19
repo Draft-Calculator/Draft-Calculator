@@ -4,17 +4,17 @@ const COL={T:"#e39b3b",ST:"#e9cd63",S:"#4a9fd4",W:"#8d97ef",SW:"#8d97ef"},TXT={T
 const LET={T:"T",S:"S",W:"W",WNA:"WNA"};
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const FLAG={nb:"Within 10 nm of a zone boundary: confirm the position on the zone chart.",river:"Inland or river port (listed position is more than 10 nm from the open sea). The zone shown is where the port lies; the sea route may cross another zone.",chiloe:"Chiloé inner channels: Annex II wording is detailed here; confirm on the chart.",brp:"Near Black Rock Point (Stewart Island): boundary position approximate; confirm on the chart.",azov:"Sea of Azov is not named in Annex II; confirm with the flag Administration.",e2:"Eastern limit of North Atlantic Winter Seasonal Zone II is not stated in Annex II; the chart shows these waters as winter.",arc:"Arctic waters are not clearly defined in Annex II; confirm with the flag Administration.",ov:"Position is inland; zone taken from the nearest sea entrance."};
-let D=null,C=null,LAND=null,CN={},sel=null,view=null,anim=null,el={};
+let D=null,C=null,LAND=null,LAND0=null,CN={},sel=null,view=null,anim=null,el={};
 const $=s=>document.querySelector(s);
 const mer=la=>Math.log(Math.tan(Math.PI/4+Math.max(-82,Math.min(82,la))*Math.PI/360));
 function dms(v,ns){const a=Math.abs(v),d=Math.floor(a),m=(a-d)*60;return d+"°"+m.toFixed(1).padStart(4,"0")+"′"+(v>=0?ns[0]:ns[1])}
 function shipL(){const v=parseFloat((document.getElementById("spL")||{}).value);return v>0?v:0}
 async function load(){if(D)return;const base=window.LLZ_BASE||"";const j=u=>fetch(base+u).then(r=>r.json());
- const [z,p,l,c]=await Promise.all([j("llz-zones.json"),j("llz-ports.json"),j("llz-land.json"),j("llz-cn.json")]);
+ const [z,p,l,c,l2]=await Promise.all([j("llz-zones.json"),j("llz-ports.json"),j("llz-land.json"),j("llz-cn.json"),j("llz-land110.json").catch(()=>null)]);
  C=LLZ.make(z);D=p.map(a=>({c:a[0],n:a[1],a:a[2]||"",cc:a[3],lon:a[4],lat:a[5],dc:a[6],f:a[7]?a[7].split(","):[],ov:a[8]||null,df:a[9]||0}));CN=c;
  mine().forEach(m=>D.push(m));
  D.forEach(p=>{p.k=(p.n+" "+p.a+" "+p.c+" "+(CN[p.cc]||"")).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")});
- const t=topojson.feature(l,l.objects.land);LAND=[];t.features.forEach(f=>{const g=f.geometry;(g.type=="Polygon"?[g.coordinates]:g.coordinates).forEach(pg=>LAND.push(pg))})}
+ const prep=tl=>{const out=[];topojson.feature(tl,tl.objects.land).features.forEach(f=>{const g=f.geometry;(g.type=="Polygon"?[g.coordinates]:g.coordinates).forEach(pg=>{let a=1e9,b=-1e9,c=1e9,d=-1e9;pg[0].forEach(q=>{if(q[0]<a)a=q[0];if(q[0]>b)b=q[0];if(q[1]<c)c=q[1];if(q[1]>d)d=q[1]});out.push({pg,bb:[a,b,c,d]})})});return out};LAND=prep(l);LAND0=l2?prep(l2):LAND}
 function mine(){let a=[];try{a=JSON.parse(localStorage.getItem("qdLlzMine")||"[]")}catch(e){}return a.map((m,i)=>({c:"MY"+(i+1),n:m.n,a:"",cc:"",lon:m.lon,lat:m.lat,dc:0,f:["mine"],ov:null,df:0,my:1}))}
 function saveMine(list){try{localStorage.setItem("qdLlzMine",JSON.stringify(list))}catch(e){}}
 function pos(s,ns){s=String(s||"").toUpperCase().replace(/,/g,".");const h=(s.match(/[NSEW]/)||[""])[0];const n=s.replace(/[^0-9.\s-]/g," ").trim().split(/\s+/).map(Number).filter(x=>!isNaN(x));if(!n.length)return NaN;let v=Math.abs(n[0])+(n[1]||0)/60+(n[2]||0)/3600;if(n[0]<0||h===ns[1])v=-v;return v}
@@ -39,10 +39,12 @@ function draw(v){const cv=el.cv,x=cv.getContext("2d"),W=cv.width,H=cv.height;con
  for(const id of ord){const z=C.zones.find(q=>q.id===id),p=z.p;for(const o of offs){x.beginPath();for(let i=0;i<p.length;i++){const u=p[i],w=p[(i+1)%p.length];if(skip(u,w))continue;const A=P(u[0]+o,u[1]),B=P(w[0]+o,w[1]);x.moveTo(A[0],A[1]);x.lineTo(B[0],B[1])}x.stroke()}}
  // arctic undefined: grey veil north of 66.5 outside winter zones is left as summer colour; labelled in card instead
  x.fillStyle="#2a3446";x.strokeStyle="#55627c";x.lineWidth=.6;
- for(const pg of LAND){for(const o of offs){let vis=false;x.beginPath();pg.forEach(r=>r.forEach((q,i)=>{const a=P(q[0]+o,q[1]);if(a[0]>-50&&a[0]<W+50)vis=true;i?x.lineTo(a[0],a[1]):x.moveTo(a[0],a[1])}));if(vis){x.fill("evenodd");x.stroke()}}}
+ const span=W/s,lo0=cx-span/2-1,lo1=cx+span/2+1,imer=y=>Math.atan(Math.sinh(y))*180/Math.PI,la1=imer(cy+H/2/s*Math.PI/180)+1,la0=imer(cy-H/2/s*Math.PI/180)-1;
+ const LL=span>90?LAND0:LAND;
+ for(const it of LL){const bb=it.bb;if(bb[3]<la0||bb[2]>la1)continue;for(const o of offs){if(bb[1]+o<lo0||bb[0]+o>lo1)continue;x.beginPath();it.pg.forEach(r=>r.forEach((q,i)=>{const a=P(q[0]+o,q[1]);i?x.lineTo(a[0],a[1]):x.moveTo(a[0],a[1])}));x.fill("evenodd");x.stroke()}}
  // graticule
  x.strokeStyle="rgba(255,255,255,.12)";x.lineWidth=1;x.fillStyle="rgba(200,215,235,.7)";x.font="10px system-ui";
- const span=W/s,st=span>200?30:span>60?10:span>20?5:span>6?1:.5;
+ const st=span>200?30:span>60?10:span>20?5:span>6?1:.5;
  for(let l=Math.ceil((cx-span/2)/st)*st;l<=cx+span/2;l+=st){const a=P(l,0)[0];x.beginPath();x.moveTo(a,0);x.lineTo(a,H);x.stroke()}
  for(let l=-80;l<=80;l+=st){const b=P(cx,l)[1];if(b<0||b>H)continue;x.beginPath();x.moveTo(0,b);x.lineTo(W,b);x.stroke();x.fillText(Math.abs(l)+"°"+(l>0?"N":l<0?"S":""),4,b-3)}
  if(v.pin){if(s>6){x.fillStyle="rgba(255,255,255,.55)";for(const p of D){if(p===v.pin)continue;const a=Q(p.lon,p.lat);if(a[0]<0||a[0]>W||a[1]<0||a[1]>H)continue;x.beginPath();x.arc(a[0],a[1],2,0,7);x.fill()}}
