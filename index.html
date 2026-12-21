@@ -608,6 +608,20 @@ html body #ds{overflow-x:clip}
 #cg .cgsrc{font-size:10px;color:#6f8399;margin-top:12px}#cg .cgfoot{font-size:10px;color:#6f8399;padding:4px 14px 14px}
 
 html body #cg .lzsb input,html body #llz .lzsb input{text-align:left!important;padding-left:2px!important}
+
+/* one-side reading, Ship Status (Dec 2026) */
+.osp{padding:4px 10px 0}.osp .seg{display:flex;min-height:30px!important;height:30px;padding:2px!important}.osp .seg button{flex:1;font-size:10.5px!important;min-height:24px!important;padding:0!important}
+.osp .osx{margin-top:5px}.osp .osr{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:6px;margin-top:5px;align-items:end}.osp .osr label{font-size:9px!important;color:#8ea0b5;margin:0 0 2px;text-align:left;display:block}
+.osp .osr input{min-height:30px!important;height:30px!important;text-align:center;width:100%;font-size:13px!important}.osp .osh{display:none}.osp.hose .osh{display:block}.osp.hose span.osh{display:inline}.osp.hose .osc{display:none}
+.osp .osl{background:#0b1623;border:1px solid #2c4058;border-radius:8px;height:30px;display:flex;align-items:center;justify-content:center;gap:5px;font-size:9px;color:#9fb3c8}.osp .osl b{color:#fff;font-size:13px}
+.osp .osn{font-size:8.5px;color:#6f8399;margin-top:3px;line-height:1.3}.osE{margin:2px 10px 8px;background:#0b1623;border:1px solid #2c4058;border-radius:8px;padding:4px 8px;font-size:10px;color:#b9c6d6}.osE b{color:#ffb35c}
+html body input.osest{background:#dbe7f3!important;color:#1d4f80!important;font-style:italic}.qdos .osp{padding:4px 0 0}.qdos .osE{margin:4px 0 0}
+#ss .ssc{padding-bottom:8px}#ss .ssc>svg,#ss .ssc>.ssub{margin-left:10px;margin-right:10px}#ss .ssc>svg{width:calc(100% - 20px)}#ss .ssub{font-size:10.5px;color:#8ea0b5;text-align:center;margin-bottom:6px}#ss .sse{color:#ffb35c}
+.k3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 10px 0}.k3>div{background:#0b1623;border:1px solid #2c4058;border-radius:10px;padding:5px 2px;text-align:center;min-width:0}.k3 small{display:block;font-size:9.5px;color:#8ea0b5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.k3 b{display:block;font-size:15px;color:#fff;white-space:nowrap}.k3 b.ok{color:#7fd6a0}.k3 b.warn{color:#ffb35c}
+#cdfig .k3{margin:6px 0 0}#ss .lg{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:10px;color:#b9c6d6;margin:6px 10px 0;justify-content:center}#ss .lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid #3a4a60}
+#ss .ssn{font-size:9px;color:#6f8399;text-align:center;margin:5px 10px 0;line-height:1.35}#ss .ssinfo{font-size:10.5px;color:#b9c6d6;text-align:center;margin:5px 10px 0;min-height:15px}#ss [data-ti]{cursor:pointer}#ss g.sel rect:first-child,#ss rect.sel{stroke:#fff!important;stroke-width:1.4!important}
+.sugb{margin:8px 10px 0;display:flex;align-items:center;gap:8px;background:#2a2213;border:1px solid #6b5422;border-radius:10px;padding:6px 10px;font-size:11px;color:#f0d79a}.sugb .t{flex:1;line-height:1.3}.sugb .sg{background:#e8a91f;color:#1a1406;border:0;border-radius:999px;padding:4px 10px;font-size:10.5px;font-weight:700;min-height:0;white-space:nowrap}.sugb .sx{background:none;border:0;color:#9a8556;font-size:16px;padding:0 2px;min-height:0}
+#tabs button span{font-size:10px}
 </style></head><body>
 <div class="bar"><button id="menuBtn" aria-label="Menu">☰</button><h1 id="ttl">QUICK DRAFT CALCULATION</h1></div>
 <div id="drawer"><div class="bk"></div><nav><h3>Menu</h3><div class="vnm" id="vnm"></div><button data-v="ds" class="on mhid">Draft Survey</button><button data-v="sp" class="mhid">Ship's Particulars</button><button data-v="cap" class="mhid">Capacity Plan</button><button data-v="hy" class="mhid">Hydrostatic Table</button><div class="msec">Planning</div><button data-v="vp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l3 3h12l3-3"/><path d="M5 17V12h14v5"/><path d="M9 12V8h6v4"/><path d="M12 8V4"/></svg><span>Voyage Draft Plan</span></button><button data-v="dwc"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20h12l-2-11H8z"/><circle cx="12" cy="6" r="2.5"/></svg><span>Deadweight Calculation</span></button><button data-v="llz"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M4.5 7.5h15M4.5 16.5h15"/><path d="M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>Load Line Zone</span></button><div class="msec">Calculators</div><button data-v="qd"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M12 13v4M10 15h4"/></svg><span>Daily Draft Calculation</span></button><button data-v="trm"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l18-4"/><path d="M12 12v8"/><path d="M8 20h8"/></svg><span>Trimming</span></button><button data-v="cd"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14M15 5v14"/><path d="M3 13h6M15 11h6"/></svg><span>Cargo Distribution (Fill %)</span></button><button data-v="rc"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg><span>Remaining Cargo</span></button><button data-v="tk"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M6 13c2-1 4 1 6 0s4-1 6 0"/><path d="M10 7h4"/></svg><span>Tank Sounding</span></button><button data-v="cg"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20l3-9h8l3 9"/><path d="M9.5 11l1-4h3l1 4"/><path d="M12 7V4"/></svg><span>Cargo Info (IMSBC / Grain)</span></button><button data-v="tl"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><span>Tools</span></button><div class="msec">Data &amp; settings</div><button id="slotBtn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"/><path d="M8 4v5h7V4"/><path d="M8 20v-6h8v6"/></svg><span>Saved files</span></button><button id="bkp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Backup all data</span></button><label for="rstIn" class="dlab"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V9"/><path d="M7 14l5-5 5 5"/><path d="M5 4h14"/></svg><span>Restore backup</span></label><button id="aboutBtn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg><span>About &amp; privacy</span></button><input type="file" id="rstIn" style="position:absolute;opacity:0;width:1px;height:1px"></nav></div>
@@ -630,7 +644,12 @@ html body #cg .lzsb input,html body #llz .lzsb input{text-align:left!important;p
 <tr><td>TPC (t/cm)</td><td><div class="calc" data-k="ptpc">–</div></td><td><div class="calc" data-k="ntpc">–</div></td></tr>
 <tr><td>LCF (m)</td><td><div class="calc" data-k="plcf">–</div></td><td><div class="calc" data-k="nlcf">–</div></td></tr>
 <tr><td>S.G.</td><td><input id="sg0" type="number" step="0.0001"></td><td><input id="sg1" type="number" step="0.0001"></td></tr></table>
-<div class="note" id="hnote"></div></div>
+<div class="qdos"><div class="osp" data-p="qd"><input type="hidden" id="qdOm"><input type="hidden" id="qdOx"><input type="hidden" id="qdOd">
+<div class="seg osg osm"><button type="button" data-o="">Both sides</button><button type="button" data-o="p">Port only</button><button type="button" data-o="s">Stbd only</button></div>
+<div class="osx" hidden><div class="seg osg osx1"><button type="button" data-o="c">Clinometer</button><button type="button" data-o="h">Level hose</button></div>
+<div class="osr"><div><label class="osc">List (°)</label><label class="osh">Level diff (cm)</label><input id="qdOa" class="osc" type="text" inputmode="decimal" placeholder="0.0"><input id="qdOh" class="osh" type="text" inputmode="decimal" placeholder="0.0"></div>
+<div><label><span class="osc">Listed to</span><span class="osh">Lower side</span></label><div class="seg osg osd"><button type="button" data-o="p">P</button><button type="button" data-o="s">S</button></div></div><div class="osl">List <b>–</b></div></div>
+<div class="osn"></div></div></div><div id="qdOE" class="osE" hidden></div></div><div class="note" id="hnote"></div></div>
 <div class="card"><h2>Ship condition</h2><div id="qdfig" class="vis"></div></div>
 <div class="note" style="padding:0 2px 8px">Weight: <b>+</b> = weight added, <b>−</b> = weight removed. Mid G: metres from midship (− fwd, + aft). Fwd / Aft corr are calculated for each row from its weight and Mid G, using the TPC, MTC and LCF at the density-corrected draft.</div>
 <div class="card" id="qdAddC"><h2>Weight changes</h2><div class="tg c1"><div class="tile"><label>Add a tank or hold from the Capacity Plan</label><select id="qdSel"><option value="">＋ Add tank / hold…</option></select></div></div><div style="padding:0 14px 12px"><button type="button" class="add sm" id="qdCorrT" style="margin:0;width:100%">▸ Show Fwd corr / Aft corr</button></div></div><div class="note" id="wnote" style="padding:0 2px 8px"></div>
@@ -669,13 +688,18 @@ html body #cg .lzsb input,html body #llz .lzsb input{text-align:left!important;p
 <div class="dr s" style="border-top:0;padding:2px 10px 4px"><span>Aft reading</span><div class="seg"><button type="button" id="amA" class="on">Aft mark</button><button type="button" id="amR">Rudder</button></div></div>
 </details>
 </div>
-<div class="card"><h2>Draft readings (m)</h2><div class="ship">
+<div class="card"><h2>Draft readings (m)</h2><div class="osp" data-p="ds"><input type="hidden" id="dsOm"><input type="hidden" id="dsOx"><input type="hidden" id="dsOd">
+<div class="seg osg osm"><button type="button" data-o="">Both sides</button><button type="button" data-o="p">Port only</button><button type="button" data-o="s">Stbd only</button></div>
+<div class="osx" hidden><div class="seg osg osx1"><button type="button" data-o="c">Clinometer</button><button type="button" data-o="h">Level hose</button></div>
+<div class="osr"><div><label class="osc">List (°)</label><label class="osh">Level diff (cm)</label><input id="dsOa" class="osc" type="text" inputmode="decimal" placeholder="0.0"><input id="dsOh" class="osh" type="text" inputmode="decimal" placeholder="0.0"></div>
+<div><label><span class="osc">Listed to</span><span class="osh">Lower side</span></label><div class="seg osg osd"><button type="button" data-o="p">P</button><button type="button" data-o="s">S</button></div></div><div class="osl">List <b>–</b></div></div>
+<div class="osn"></div></div></div><div class="ship">
 <div class="st l">‹ PORT</div><div class="st r">STBD ›</div>
 <div class="hullw"><svg viewBox="0 0 100 300" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M50 1 C78 8 99 30 99 52 L99 262 L92 299 L8 299 L1 262 L1 52 C1 30 22 8 50 1 Z"/></svg></div>
 <div class="sl" style="grid-row:2"><input id="dfp" type="number" step="0.001"><span class="ln"></span></div><div class="sc" style="grid-row:2"><div class="in"><b>FWD</b><div class="calc" data-k="ds_fm">–</div></div></div><div class="sr" style="grid-row:2"><span class="ln"></span><input id="dfs" type="number" step="0.001"></div>
 <div class="sl" style="grid-row:3"><input id="dmp" type="number" step="0.001"><span class="ln"></span></div><div class="sc" style="grid-row:3"><div class="in"><b>MID</b><div class="calc" data-k="ds_mm">–</div></div></div><div class="sr" style="grid-row:3"><span class="ln"></span><input id="dms" type="number" step="0.001"></div>
 <div class="sl" style="grid-row:4"><input id="dap" type="number" step="0.001"><span class="ln"></span></div><div class="sc" style="grid-row:4"><div class="in"><b>AFT</b><div class="calc" data-k="ds_am">–</div></div></div><div class="sr" style="grid-row:4"><span class="ln"></span><input id="das" type="number" step="0.001"></div>
-</div></div>
+</div><div id="dsOE" class="osE" hidden></div></div>
 <div class="card" id="dsCorr"><h2>Draft corrections <button type="button" class="inf" id="dcInfo" aria-label="How to fill">ⓘ</button></h2>
 <div class="tg"><div class="tile"><label><span>Fwd marks from FP<br><small>+ aft of FP</small></span></label><span class="sgn"><button type="button" class="pm" tabindex="-1">±</button><input id="ddf" type="text" inputmode="decimal"></span></div><div class="tile"><label><span>Mid marks from midship<br><small>+ aft, − forward</small></span></label><span class="sgn"><button type="button" class="pm" tabindex="-1">±</button><input id="ddm" type="text" inputmode="decimal"></span></div><div class="tile"><label><span id="dadl">Aft marks from AP<br><small>+ forward of AP</small></span></label><span class="sgn"><button type="button" class="pm" tabindex="-1">±</button><input id="dda" type="text" inputmode="decimal"></span></div></div>
 <div class="tg c2"><div class="tile key"><label>LBM – length between marks (m)</label><div class="calc" data-k="ds_lbm">–</div></div><div class="tile"><label>LBP (m)</label><div class="calc" id="dsLBPv">–</div></div></div>
@@ -751,7 +775,7 @@ Cargo = Net − Constant</code><ul><li>Deductibles = ballast, fuel, fresh water,
 <div style="text-align:center"><button type="button" class="add" id="vpClear" style="background:#64748b">Clear voyage plan</button></div>
 </div>
 
-<nav id="tabs"><button data-v="ds" class="on"><b>⚖</b><span>Draft<br>Survey</span></button><button data-v="sp"><b>⚓︎</b><span>Ship's<br>Particulars</span></button><button data-v="cap"><b>▤</b><span>Capacity<br>Plan</span></button><button data-v="hy"><b>≋</b><span>Hydrostatic<br>Table</span></button></nav>
+<nav id="tabs"><button data-v="ds" class="on"><b>⚖</b><span>Draft<br>Survey</span></button><button data-v="ss"><b><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" style="vertical-align:-3px"><path d="M3 14h18l-2.5 5h-13z"/><path d="M7 14V9h6v5M13 11h4v3"/><path d="M9 9V6h2v3"/></svg></b><span>Ship<br>Status</span></button><button data-v="sp"><b>⚓︎</b><span>Ship's<br>Particulars</span></button><button data-v="cap"><b>▤</b><span>Capacity<br>Plan</span></button><button data-v="hy"><b>≋</b><span>Hydrostatic<br>Table</span></button></nav>
 <div id="cd" style="display:none">
 
 <div class="card"><h2>Cargo to load</h2>
@@ -842,6 +866,7 @@ Cargo = Net − Constant</code><ul><li>Deductibles = ballast, fuel, fresh water,
 <div class="tg"><div class="tile " style="grid-column:1/-1"><label>Ship's name</label><input id="spName" class="nosave" type="text" style="text-align:left"></div><div class="tile "><label>IMO number</label><input id="spIMO" type="text" style="text-align:left" placeholder=""></div><div class="tile "><label>Call sign</label><input id="spCall" type="text" style="text-align:left" placeholder=""></div><div class="tile "><label>Flag</label><input id="spFlag" type="text" style="text-align:left" placeholder=""></div></div>
 <div class="tg"><div class="tile "><label>Ship type</label><input id="spType" type="text" style="text-align:left" placeholder=""></div><div class="tile "><label>Year built</label><input id="spYear" type="text" style="text-align:left" placeholder=""></div><div class="tile "><label>Number of holds</label><select id="spHolds"><option>5</option><option>7</option><option>9</option></select></div></div>
 <div class="tg"><div class="tile "><label>LPP (m)</label><input id="spL" type="number" step="0.01"></div><div class="tile "><label>Breadth moulded (m)</label><input id="spB" type="number" step="0.01"></div><div class="tile "><label>Depth moulded (m)</label><input id="spD" type="number" step="0.01"></div></div>
+<div class="tg"><div class="tile "><label>Beam at FWD marks (m)</label><input id="spBF" type="number" step="0.1" placeholder="5"></div><div class="tile "><label>Beam at AFT marks (m)</label><input id="spBA" type="number" step="0.1" placeholder="10"></div><div class="tile"><label>One-side reading</label><button type="button" class="add sm" id="spLearn" style="margin:0;width:100%;min-height:34px;padding:0 4px;font-size:11px">Learn from survey</button></div></div><div class="hint" style="font-size:9.5px">Waterline beam at the FWD and AFT draft marks, used when only one side is read. "Learn from survey" works them out from a Draft Survey with both sides read while the ship has a list.</div>
 <div class="tg"><div class="tile "><label>Lightship (t)</label><input id="spLS" type="number" step="0.1"></div><div class="tile "><label>Constant (t)</label><input id="spCon" type="number" step="0.1"></div><div class="tile "><label>Keel thickness (m)</label><input id="spKeel" type="number" step="0.001"></div></div>
 <div class="tg"><div class="tile "><label>Summer draft (m)</label><div class="calc" data-k="sp_d">–</div></div><div class="tile "><label>Summer displ. (t)</label><div class="calc" data-k="sp_dis">–</div></div><div class="tile "><label>Summer DWT (t)</label><div class="calc" data-k="sp_dw">–</div></div></div>
 <div id="sphy" hidden></div></div>
@@ -853,6 +878,7 @@ Cargo = Net − Constant</code><ul><li>Deductibles = ballast, fuel, fresh water,
 </div>
 
 <div id="tk" style="display:none"></div>
+<div id="ss" style="display:none"></div>
 <div id="llz" style="display:none"></div>
 <div id="cg" style="display:none"></div>
 <div id="cap" style="display:none">
@@ -885,7 +911,7 @@ if(firstRun&&lsg("qdState")){try{const o=JSON.parse(lsg("qdState"));o.lr=lsg("lc
 const FREE=VCUR==="Free vessel";lss("vessels",JSON.stringify(VREG));lss("vesselAct",VCUR);document.body.classList.toggle("free",FREE);
 /* ---------- menu ---------- */
 const dr=$("drawer");$("menuBtn").onclick=()=>dr.classList.add("open");dr.querySelector(".bk").onclick=()=>dr.classList.remove("open");
-const TT={qd:"DAILY DRAFT CALCULATION",sp:"SHIP'S PARTICULARS",cap:"CAPACITY PLAN",ds:"DRAFT SURVEY",vp:"VOYAGE DRAFT PLAN",trm:"TRIMMING",cd:"CARGO DISTRIBUTION (FILL %)",dwc:"DEADWEIGHT CALCULATION",hy:"HYDROSTATIC TABLE",rc:"REMAINING CARGO / DRAFT LIMIT",tl:"TOOLS",tk:"TANK SOUNDING",llz:"LOAD LINE ZONE",cg:"CARGO INFO",nt:"NOTES"};
+const TT={ss:"SHIP STATUS",qd:"DAILY DRAFT CALCULATION",sp:"SHIP'S PARTICULARS",cap:"CAPACITY PLAN",ds:"DRAFT SURVEY",vp:"VOYAGE DRAFT PLAN",trm:"TRIMMING",cd:"CARGO DISTRIBUTION (FILL %)",dwc:"DEADWEIGHT CALCULATION",hy:"HYDROSTATIC TABLE",rc:"REMAINING CARGO / DRAFT LIMIT",tl:"TOOLS",tk:"TANK SOUNDING",llz:"LOAD LINE ZONE",cg:"CARGO INFO",nt:"NOTES"};
 document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{dr.classList.remove("open");const v0=b.dataset.v;document.querySelectorAll("[data-v]").forEach(x=>x.classList.toggle("on",x.dataset.v===v0));for(const v in TT)$(v).style.display=v0==v?"":"none";setTitle(v0);scrollTo(0,0)});
 document.addEventListener("click",async e=>{const i=e.target.closest("input[readonly].ro");if(!i||FREE||!i.id)return;const fw=/fwcap$/.test(i.id),to=fw?"cap":"sp";if(!document.querySelector(`#drawer [data-v="${to}"]`))return;if(await askC(fw?"This value is the total fresh water tank capacity from the Capacity Plan. Open the Capacity Plan to change it?":"This value is shared from Ship's Particulars. Open Ship's Particulars to change it?"))document.querySelector(`#drawer [data-v="${to}"]`).click()});
 /* ---------- hydrostatic data ---------- */
@@ -979,10 +1005,10 @@ if(e.target.classList.contains("del")){const tr=e.target.closest("tr");if(tr.dat
 const EX={};
 function put(k,v,d,fx,st){const el=document.querySelector(`[data-k="${k}"]`);const ok=v!=null&&!isNaN(v);if(el)el.textContent=ok?v.toFixed(d):"–";EX[k]={fx,st}}
 function lcfA(x,L2){if(x==null)return null;const r=$("lcfref").value;return r=="aft"?x:r=="fwd"?-x:(L2??val($("lpp")))/2-x}
-function calc(){qdSync();vpSync();
+function calc(){if(typeof osApply=="function")osApply();qdSync();vpSync();
 const L=val($("lpp")),need="Needs hydrostatic table and Fwd & Aft drafts";
 const sgT=val($("tsg"))||1.025,sg0=has("sg0")?val($("sg0")):sgT,sg1=has("sg1")?val($("sg1")):sg0,k0=sg0/sgT,k1=sg1/sgT;
-const hF=has("pf"),hA=has("pa"),hM=has("pm"),pf=val($("pf")),pa=val($("pa")),pm=val($("pm"));
+const qO=typeof qdOC=="function"?qdOC:()=>0;const hF=has("pf"),hA=has("pa"),hM=has("pm"),pf=val($("pf"))+qO("f"),pa=val($("pa"))+qO("a"),pm=val($("pm"))+qO("m");
 const both=hF&&hA,pt=pa-pf,pmean=(pf+pa)/2,f3=x=>x.toFixed(3);
 $("hnote").textContent=H.length>1?"":"Load a hydrostatic table (menu) to calculate displacement, TPC, MTC, LCF and the new draft.";
 put("pt",both?pt:null,3,"Trim = Aft draft − Fwd draft",`Trim = ${f3(pa)} − ${f3(pf)} = ${f3(pt)} m`);
@@ -1228,11 +1254,11 @@ function setSM(m){SM=m;dsUI()}
 function setOP(o){OP=o=="disc"?"disc":"load";dsUI()}
 
 $("dsUseD").onclick=()=>{if(DSR.cg!=null){$("dinit").value=DSR.cg.toFixed(1);const b=$("dsUseD");b.textContent="Kept ✓";setTimeout(()=>b.textContent="Keep as cargo on board at the start",1500);calc();save()}};
-let DSL={};const SLF=["dfp","dfs","dmp","dms","dap","das","ddf","ddm","dda","dd"],SMS=["initial","inter","final"];
+let DSL={};const SLF=["dfp","dfs","dmp","dms","dap","das","ddf","ddm","dda","dd","dsOm","dsOx","dsOd","dsOa","dsOh"],SMS=["initial","inter","final"];
 const sKey=()=>OP+"-"+SM,sIdx=(o,m)=>(o=="disc"?3:0)+SMS.indexOf(m);
 function dsGet(){return{m:Object.fromEntries(SLF.map(i=>[i,$(i).value])),r:[...$("dded").querySelectorAll("tr")].map(tr=>[...tr.querySelectorAll("input:not(.sdi)")].map(i=>i.value)),r2:[...$("dded").querySelectorAll("tr")].map(tr=>[...tr.querySelectorAll(".sdi")].map(i=>i.value))}}
 function dsPut(o){if(o){SLF.forEach(i=>{$(i).value=o.m[i]??""});if(o.r&&o.r.length){$("dded").innerHTML=o.r.map(()=>dedRow("")).join("");[...$("dded").querySelectorAll("tr")].forEach((tr,ri)=>{[...tr.querySelectorAll("input:not(.sdi)")].forEach((i,ii)=>i.value=o.r[ri][ii]??"");if(o.r2&&o.r2[ri])[...tr.querySelectorAll(".sdi")].forEach((i,ii)=>i.value=o.r2[ri][ii]??"")})}}
-else{["dfp","dfs","dmp","dms","dap","das"].forEach(i=>$(i).value="");$("dded").querySelectorAll(".dw").forEach(i=>i.value="")}}
+else{["dfp","dfs","dmp","dms","dap","das","dsOm","dsOa","dsOh"].forEach(i=>$(i).value="");$("dded").querySelectorAll(".dw").forEach(i=>i.value="")}}
 let dsBusy=false;
 async function goSurvey(op,sm){op=op=="disc"?"disc":"load";if(dsBusy||(op==OP&&sm==SM))return;dsBusy=true;const d=Math.sign(sIdx(op,sm)-sIdx(OP,SM));DSL[sKey()]=dsGet();
 const cards=[...document.querySelectorAll("#ds > .card")].filter(c=>c.id!="dsSetup"&&c.id!="ckCard"&&c.offsetParent),rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1725,17 +1751,11 @@ put("cd_s",ok?R.mean1-(val($("cdF"))+val($("cdA")))/2:null,3,"Mean draft change 
 let msg;if(!ok)msg=`<span style="font-weight:500;color:var(--mut)">Still needed: ${miss.join(", ")}.</span>`;
 else{msg=`${f1(W)} t into ${sel.length} hold${sel.length>1?"s":""}${fill!=null?` · equal fill ${f1(fill)} %`:""}<br>Final trim ${f3(R.t)} m · ${Math.abs(R.t-td)<0.005?(opt=="e"?"even keel reached":"wanted trim reached"):`wanted ${f3(td)} m`}`;if(Math.abs(R.t-td)>=0.005)warn.push("The wanted trim cannot be reached with these holds and limits. The closest result is shown.")}
 $("cdmsg").innerHTML=msg;$("cdwarn").innerHTML=warn.length?`<div class="note" style="padding:2px 12px 8px;color:var(--warn)">⚠ ${[...new Set(warn)].map(esc).join("<br>⚠ ")}</div>`:"";
-// illustration
-const showW=(ok||(sel.length&&W>0&&!adj))?w:null;let g=`<path d="M14 90 L30 156 L310 156 L326 90 Z" style="fill:#0a1d31;stroke:#29a3e0;stroke-width:2.5"/>`;
-const bw=Math.min(30,.8*(n>1?260/(n-1):30)),mxw=showW?Math.max(...sel.map(i=>showW[i]),1):1;
-for(let i=0;i<n;i++){const px=n>1?40+i*(260/(n-1)):170,u=sel.includes(i),v=showW&&u?showW[i]:0,fr=cap[i]>0&&showW&&u?Math.min(v/cap[i],1):(showW&&u?v/mxw:0),hh=44*fr;
- g+=`<rect x="${px-bw/2}" y="98" width="${bw}" height="44" rx="3" style="fill:#0d2740;stroke:${u?"#e8a91f":"#2a5a85"};stroke-width:${u?2:1}"/>`;
- if(hh>0)g+=`<rect x="${px-bw/2+1}" y="${142-hh}" width="${bw-2}" height="${hh}" rx="2" style="fill:${cap[i]>0&&v>cap[i]*1.0001?"#b3382c":"#7fd34a"};opacity:.8"/>`;
- g+=`<text x="${px}" y="116" text-anchor="middle" font-size="${bw<20?8:10}" font-weight="700" style="fill:${u?"#fff":"#8aa3bb"}">H${i+1}</text>`;
- if(showW&&u){g+=`<text x="${px}" y="90" text-anchor="middle" font-size="8.5" font-weight="700" style="fill:#e8a91f">${v.toFixed(0)}</text>`;if(cap[i]>0)g+=`<text x="${px}" y="152" text-anchor="middle" font-size="7.5" style="fill:#cfe3f3">${(v/cap[i]*100).toFixed(0)}%</text>`}}
-g+=`<text x="14" y="16" font-size="10" font-weight="700" style="fill:#35b6f5">‹ FWD</text><text x="326" y="16" text-anchor="end" font-size="10" font-weight="700" style="fill:#35b6f5">AFT ›</text>`;
-if(ok)g+=`<text x="14" y="176" font-size="9.5" style="fill:#e8f1f9">F ${f3(F)} → ${f3(R.F1)}</text><text x="326" y="176" text-anchor="end" font-size="9.5" style="fill:#e8f1f9">A ${f3(A)} → ${f3(R.A1)}</text><text x="170" y="176" text-anchor="middle" font-size="9.5" style="fill:#e8a91f">trim ${(A-F).toFixed(2)} → ${(R.A1-R.F1).toFixed(2)}</text>`;
-$("cdfig").innerHTML=`<svg viewBox="0 0 340 186" width="100%">${g}</svg><div class="vleg"><span><i style="background:#7fd34a"></i>Cargo (fill level)</span><span><i style="background:#b3382c"></i>Over capacity</span></div><div class="hint" style="padding:2px 0 0">Schematic: holds evenly spaced from forward to aft. Figures above are tonnes, below are fill %.</div>`}
+// illustration (ship drawing, holds at their Mid G)
+if($("cd").style.display=="none"){$("cdfig").dataset.dirty="1"}else try{$("cdfig").dataset.dirty="";const ship=ssShip(),Gc=ssCap(),hl=[];for(let i=0;i<n;i++){const u=sel.includes(i),v=ok&&u?w[i]:0;hl.push({n:nm[i],lcg:xs[i]==null?NaN:xs[i],t:v,f:ok&&u&&cap[i]>0?v/cap[i]*100:undefined,vol:vol[i]})}
+ Gc.hold=hl;const lay=ssLayout(ship,Gc);lay.items.forEach(it=>{it.f=it.k=="hold"?it.t.f:undefined});
+ const dr=ok?{F:R.F1,A:R.A1}:(hF&&hA?{F,A}:null),tl3=(l,v,u)=>`<div><small>${l}</small><b>${v}</b><small>${u}</small></div>`,t1=ok?(Math.abs(R.t)<5e-4?0:R.t):null;
+ $("cdfig").innerHTML=ssSide({id:"cS",ship,lay,dr,mode:"cargo",noDr:"Enter the initial drafts"})+ssTop({id:"cT",ship,lay,mode:"cargo"})+`<div class="k3">${tl3("Cargo",W>0?Math.round(W).toLocaleString("en-US"):"–","t")}${tl3("Trim",t1==null?"–":Math.abs(t1).toFixed(2)+" m",t1==null?"":Math.abs(t1)<0.005?"even keel":t1>0?"by stern":"by head")}${tl3("Mean",ok?f3(R.mean1):"–","m")}</div><div class="vleg" style="justify-content:center"><span><i style="background:#c48a45"></i>Cargo (fill level)</span><span><i style="background:#d0453a"></i>Over capacity</span></div><div class="hint" style="padding:2px 0 0;font-size:9px;text-align:center">${ok?"Final drafts after loading. ":"Initial drafts until the result is ready. "}${lay.even?"Holds spaced evenly (no Mid G). ":"Holds and tanks at their Capacity Plan Mid G, length to scale. "}</div>`}catch(e){$("cdfig").innerHTML=""}}
 
 
 /* ---------- in-page dialogs (browser pop-ups can be blocked) ---------- */
@@ -2074,7 +2094,7 @@ if(id=="tkDl"){if(!await askC("Delete the sounding table of this tank?"))return;
 if(id=="tkSv"){pv();if(!ED.p||ED.p.err){askA(ED.p?ED.p.err:"Paste or import the table first.");return}const t={u:ED.u,tr:ED.p.tr,rows:ED.p.rows};
 if(ED.lco&&ED.lp){if(ED.lp.err){askA("List correction: "+ED.lp.err);return}t.lc={an:ED.lp.tr,rows:ED.lp.rows}}TBL[ED.tid]=t;svT();btns();E.classList.remove("on")}});
 $("capg").addEventListener("click",e=>{const b=e.target.closest(".cpst");if(b){e.stopPropagation();edit(b.closest("tr").dataset.tid)}},true);
-window.__tk={TBL:()=>TBL,SND:()=>SND,totals,render,parse,has:()=>Object.keys(TBL).length>0,edit};
+window.__tk={TBL:()=>TBL,SND:()=>SND,totals,render,parse,has:()=>Object.keys(TBL).length>0,edit,tank:(g,tid)=>{try{const t=caps(g).find(x=>x.tid==tid);return t?rowV(g,t,capDen(g),tl(g)):null}catch(e){return null}}};
 })();
 
 
@@ -2166,7 +2186,7 @@ var S=[
 ["You are ready","Open ⓘ next to a page title for the full instructions. Fair winds!","ds",null]];
 var i=0,O=$("tourO"),C=O.querySelector(".tc");
 function clr(){document.querySelectorAll(".tour-hl").forEach(function(e){e.classList.remove("tour-hl")})}
-function go(n){i=Math.max(0,Math.min(S.length-1,n));var s=S[i];clr();var b=document.querySelector('#drawer [data-v="'+s[2]+'"]');if(b){b._su=1;b.click();b._su=0}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));var s=S[i];clr();var b=document.querySelector('#drawer [data-v="'+s[2]+'"]')||document.querySelector('#tabs [data-v="'+s[2]+'"]');if(b){b._su=1;b.click();b._su=0}
  O.classList.add("on");C.querySelector("h3").textContent=s[0];C.querySelector("p").textContent=s[1];
  C.querySelector(".dots").innerHTML=S.map(function(_,k){return'<i class="'+(k<=i?"on":"")+'"></i>'}).join("");
  C.querySelector(".nx").textContent=i==S.length-1?"Finish":"Next";C.querySelector(".bk").style.visibility=i?"visible":"hidden";
@@ -2249,7 +2269,7 @@ if(k==="cap")return[].some.call(document.querySelectorAll('#capg .card[data-g="h
 if(k==="ll")return[].some.call($("llt").querySelectorAll("tr"),function(r){return parseFloat(r.querySelectorAll("input")[1].value)>0})}catch(e){return true}return true}
 function pend(all){return ST.filter(function(x){return(all||x[0]!=="tk")&&!ok(x[0])})}
 var sk=[],cur=-1,wait=false,S=document.createElement("div");S.id="suS";document.body.appendChild(S);
-function go(p){var b=document.querySelector('#drawer [data-v="'+p+'"]');if(b){b._su=1;b.click();b._su=0}}
+function go(p){var b=document.querySelector('#drawer [data-v="'+p+'"]')||document.querySelector('#tabs [data-v="'+p+'"]');if(b){b._su=1;b.click();b._su=0}}
 function close(){S.classList.remove("on");S.innerHTML=""}
 function badge(){var m=$("menuBtn");if(!m)return;var n=pend().length,e=m.querySelector(".sub");if(!n||(typeof FREE!=="undefined"&&FREE)){if(e)e.remove();return}if(!e){e=document.createElement("span");e.className="sub";m.style.position="relative";m.appendChild(e)}e.textContent=n}
 function sheet(h){S.innerHTML='<div class="sb">'+h+'</div>';S.classList.add("on")}
@@ -2267,14 +2287,175 @@ function progress(after){var p=pend(!after);if(!p.length){close();badge();return
  $("suCont").onclick=function(){sk=[];step(nx)};$("suClose").onclick=function(){close();badge()};badge()}
 window.startSetup=function(auto){if(!AUTO&&auto)return;var seen=false;try{seen=localStorage.getItem("qdSuDone")==="1"}catch(e){}if(auto&&seen)return;if(!pend().length)return;sk=[];next()};
 window.openSetup=function(){sk=[];progress(false)};window.__su={ok:ok,pend:pend,st:function(){return{wait:wait,cur:cur,sk:sk}}};
-/* gate */
-var dr=$("drawer");if(dr)dr.addEventListener("click",function(e){var b=e.target.closest("[data-v]");if(!b||b._su||!AUTO||($("tourO")&&$("tourO").classList.contains("on")))return;var need=NEED[b.dataset.v];if(!need)return;var miss=need.filter(function(k){return!ok(k)});if(!miss.length)return;
- e.stopImmediatePropagation();e.preventDefault();var k=miss[0];
- sheet('<h3>'+NAME[k]+' needed</h3><p>'+(b.textContent.replace(/\s+/g," ").trim())+' needs the '+NAME[k].toLowerCase()+'. Set it up first, then come back.'+(miss.length>1?' Still missing after that: '+miss.slice(1).map(function(z){return NAME[z].toLowerCase()}).join(", ")+'.':'')+'</p><button class="p" id="suG1">Set up '+NAME[k].toLowerCase()+'</button><button id="suG2">Not now</button>');
- $("suG1").onclick=function(){close();var d=$("drawer");d&&d.classList.remove("open");go(PAGE[k])};$("suG2").onclick=close},true);
+/* gate: pages always open; a small strip says what the results still need */
+var dr=$("drawer");if(dr)dr.addEventListener("click",function(e){var b=e.target.closest("[data-v]");if(!b||b._su)return;var v=b.dataset.v,need=NEED[v]||[],miss=AUTO?need.filter(function(k){return!ok(k)}):[];
+ setTimeout(function(){if(window.ssBanner)window.ssBanner(v,miss,NAME,function(k){var d=$("drawer");d&&d.classList.remove("open");go(PAGE[k])})},0)},true);
 /* menu entry + badge + auto-advance */
 var nav=document.querySelector("#drawer nav"),ab=$("aboutBtn");if(nav&&ab){var b=document.createElement("button");b.type="button";b.id="suBtn";b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M9 12l2 2 4-4"/></svg><span>Setup progress</span>';b.onclick=function(){var d=$("drawer");d&&d.classList.remove("open");window.openSetup()};nav.insertBefore(b,ab)}
 setInterval(function(){badge();if(wait&&cur>=0&&ok(ST[cur][0])){wait=false;var p=pend().filter(function(x){return sk.indexOf(x[0])<0});if(p.length)step(p[0][0]);else fin()}},1200);
 setTimeout(badge,800)}catch(e){}})();
+</script>
+<script>
+/* ===== one-side draft reading, Ship Status, ship drawings (Dec 2026) ===== */
+(function(){
+const N=x=>{const v=parseFloat(String(x==null?"":x).replace(/,/g,""));return isNaN(v)?NaN:v};
+const iv=id=>{const e=$(id);return e?N(e.value):NaN};
+const kv=k=>{const e=document.querySelector(`[data-k="${k}"]`);if(!e)return NaN;const t=e.textContent.trim();return t==="–"?NaN:N(t.replace(/[^0-9.\-]/g,""))};
+/* ---- one side ---- */
+const BM=()=>({B:iv("spB"),F:iv("spBF")>0?iv("spBF"):5,A:iv("spBA")>0?iv("spBA"):10});
+function osTan(p){const B=iv("spB"),x=$(p+"Ox").value=="h"?"h":"c";if(x=="h"){const cm=iv(p+"Oh");if(!(cm>=0)||!(B>0))return null;return cm/100/B}const d=iv(p+"Oa");if(!(d>=0)||d>=45)return null;return Math.tan(d*Math.PI/180)}
+function osSync(p){const P=document.querySelector(`.osp[data-p="${p}"]`);if(!P)return;const m=$(p+"Om").value,x=$(p+"Ox").value=="h"?"h":"c",d=$(p+"Od").value=="p"?"p":"s";
+ P.querySelectorAll(".osm button").forEach(b=>b.classList.toggle("on",b.dataset.o===(m||"")));P.querySelectorAll(".osx1 button").forEach(b=>b.classList.toggle("on",b.dataset.o===x));P.querySelectorAll(".osd button").forEach(b=>b.classList.toggle("on",b.dataset.o===d));
+ P.querySelector(".osx").hidden=!m;P.classList.toggle("hose",x=="h");
+ const t=osTan(p),B=iv("spB"),deg=t==null?null:Math.atan(t)*180/Math.PI;P.querySelector(".osl b").textContent=deg==null?"–":deg.toFixed(2)+"° "+(deg<0.005?"":d.toUpperCase());
+ P.querySelector(".osn").textContent=x=="h"?(B>0?`Span = breadth ${B.toFixed(2)} m (Ship's Particulars) · tan list = ${t==null?"–":(t*B).toFixed(3)+" ÷ "+B.toFixed(2)}`:"Enter the breadth in Ship's Particulars (hose span = breadth)."):`Beam at marks: FWD ${BM().F} m · AFT ${BM().A} m (Ship's Particulars)`}
+window.osApply=function(){try{["ds","qd"].forEach(osSync);qdNote();
+ /* Draft Survey: fill the other side */
+ const m=$("dsOm")?$("dsOm").value:"",src=m=="s"?["dfs","dms","das"]:["dfp","dmp","dap"],dst=m=="s"?["dfp","dmp","dap"]:["dfs","dms","das"],E=$("dsOE");
+ ["dfp","dmp","dap","dfs","dms","das"].forEach(id=>{const e=$(id);if(dst.includes(id)&&m){e.readOnly=true;e.classList.add("osest")}else if(e.classList.contains("osest")){e.readOnly=false;e.classList.remove("osest")}});
+ if(!m){if(E)E.hidden=true;return}
+ const t=osTan("ds"),b=BM(),sg=$("dsOd").value=="p"?-1:1,bw=[b.F,b.B,b.A],side=m=="s"?-1:1,dd=[];
+ src.forEach((id,k)=>{const v=iv(id),o=$(dst[k]);if(t==null||isNaN(v)||!(bw[k]>0)){o.value="";dd.push(null);return}const d=bw[k]*t*sg*side;dd.push(d);o.value=(v+d).toFixed(3)});
+ if(E){E.hidden=false;E.innerHTML=`<b>Estimated</b> ${m=="s"?"port":"stbd"}: `+(t==null?"enter the list":["FWD","MID","AFT"].map((n,k)=>n+" "+(dd[k]==null?"–":(dd[k]>=0?"+":"")+dd[k].toFixed(3))).join(" · "))}}catch(e){}};
+window.qdOC=function(w){try{const m=$("qdOm").value;if(!m)return 0;const t=osTan("qd");if(t==null)return 0;const b=BM(),bw=w=="f"?b.F:w=="a"?b.A:b.B,sg=$("qdOd").value=="p"?-1:1;
+ /* reading on one side → centreline: + half the side difference toward the deeper side */
+ return(m=="p"?1:-1)*sg*bw/2*t}catch(e){return 0}};
+function qdNote(){const E=$("qdOE");if(!E)return;const m=$("qdOm").value;if(!m||osTan("qd")==null){E.hidden=true;return}E.hidden=false;
+ E.innerHTML=`<b>Centreline</b> drafts used (from ${m=="p"?"port":"stbd"} readings): `+[["f","Fwd"],["m","Mid"],["a","Aft"]].map(([w,n])=>{const c=qdOC(w);return n+" "+(c>=0?"+":"")+c.toFixed(3)}).join(" · ")}
+document.addEventListener("click",e=>{const b=e.target.closest(".osp .seg button");if(!b)return;const P=b.closest(".osp"),p=P.dataset.p,g=b.parentElement;
+ const id=g.classList.contains("osm")?"Om":g.classList.contains("osx1")?"Ox":"Od";$(p+id).value=b.dataset.o;
+ if(id=="Om"&&p=="ds"&&!b.dataset.o){/* back to both sides: keep values, unlock */}
+ calc();save()});
+/* ---- learn beam at marks ---- */
+const lb=$("spLearn");if(lb)lb.onclick=()=>{const B=iv("spB"),g=(a,b)=>iv(b)-iv(a),dM=g("dmp","dms"),dF=g("dfp","dfs"),dA=g("dap","das");
+ if(!(B>0)){askA("Enter the breadth first.");return}if($("dsOm").value){askA("Switch Draft Survey to Both sides and read both sides of a listed ship first.");return}
+ if([dM,dF,dA].some(isNaN)||Math.abs(dM)<0.02){askA("Needs a Draft Survey with both sides read and a list: the midship port and stbd drafts must differ by at least 2 cm.");return}
+ const bf=B*dF/dM,ba=B*dA/dM;if(!(bf>0&&bf<=B*1.05&&ba>0&&ba<=B*1.05)){askA(`These readings give FWD ${bf.toFixed(1)} m and AFT ${ba.toFixed(1)} m, which is not possible. Check the readings (the list must be the same at all marks).`);return}
+ $("spBF").value=bf.toFixed(1);$("spBA").value=ba.toFixed(1);calc();save();askA(`Learned from the current survey: beam at FWD marks ${bf.toFixed(1)} m, AFT marks ${ba.toFixed(1)} m.`)};
+
+/* ---- Capacity Plan reader ---- */
+window.ssCap=function(){const G={};document.querySelectorAll("#capg .card[data-g]").forEach(c=>{const g=c.dataset.g;G[g]=[...c.querySelectorAll("tbody tr")].map((r,i)=>{const q=k=>{const e=r.querySelector(k);return e?N(e.value):NaN};const ne=r.querySelector(".cpn");return{n:ne?ne.value.trim()||("#"+(i+1)):"#"+(i+1),vol:q(".cpv"),lcg:q(".cpg"),kg:q(".cpk"),tcg:q(".cpt"),tid:r.dataset.tid,i}})});return G};
+window.ssShip=function(){const L=iv("spL")>0?iv("spL"):iv("lpp"),B=iv("spB"),D=iv("spD");return{L:L>0?L:180,B:B>0?B:30,D:D>0?D:16,ok:L>0&&B>0&&D>0}};
+/* ---- layout (see Ship Status) ---- */
+const side=t=>{const n=t.n||"";if(/(^|[\s\-(\/])(P|PORT)\)?$/i.test(n)||t.tcg<-0.5)return"P";if(/(^|[\s\-(\/])(S|STBD)\)?$/i.test(n)||t.tcg>0.5)return"S";return"C"};
+function layout(ship,G){const{L,B,D}=ship,dbH=0.1*D,out=[];
+ let H=(G.hold||[]).filter(t=>isFinite(t.lcg)).sort((a,b)=>a.lcg-b.lcg),even=false;
+ if(!H.length&&(G.hold||[]).length){even=true;const n=G.hold.length,f=-L/2+0.07*L,a=L/2-0.2*L,w=(a-f)/n;H=G.hold.map((t,i)=>Object.assign({},t,{lcg:f+w*(i+0.5)})).sort((a,b)=>a.lcg-b.lcg)}
+ let hf=-L/2+0.07*L,ha=L/2-0.2*L;
+ if(H.length){const bd=[];for(let i=1;i<H.length;i++)bd.push((H[i-1].lcg+H[i].lcg)/2);
+  const f0=H.length>1?2*H[0].lcg-bd[0]:H[0].lcg-0.08*L,a0=H.length>1?2*H.at(-1).lcg-bd.at(-1):H[0].lcg+0.08*L;
+  H.forEach((h,i)=>out.push({k:"hold",t:h,side:"C",lv:"H",zone:"C",x0:Math.max(-L/2,i?bd[i-1]:f0),x1:Math.min(L/2,i<H.length-1?bd[i]:a0),z0:dbH,z1:D}));hf=Math.max(-L/2,f0);ha=Math.min(L/2,a0)}
+ const tanks=[];["bal","fo","do","fw","gw"].forEach(g=>(G[g]||[]).forEach(t=>{if(!isFinite(t.lcg))return;tanks.push({k:g,t,side:side(t)})}));
+ tanks.forEach(o=>{const t=o.t,n=t.n||"",kg=isFinite(t.kg)&&t.kg>0?t.kg:NaN;
+  o.zone=/FPT|F\.P\.T|FORE ?PEAK/i.test(n)||t.lcg<hf?"F":/APT|A\.P\.T|AFT ?PEAK/i.test(n)&&t.lcg>ha?"A":t.lcg>ha?"E":"C";
+  o.lv=!isNaN(kg)?(kg<0.2*D?"DB":kg>0.6*D?"TOP":"MID"):/D\/?B|DOUBLE/i.test(n)?"DB":/TOP|TST|T\.S\.T|UPPER|UWT/i.test(n)?"TOP":/HOP|WING|SIDE/i.test(n)?"MID":"DB";
+  const k2=isNaN(kg)?(o.lv=="DB"?0.05*D:o.lv=="TOP"?0.85*D:0.4*D):kg;
+  if(o.zone=="C"){o.z0=o.lv=="DB"?0:o.lv=="TOP"?0.72*D:dbH;o.z1=o.lv=="DB"?dbH:o.lv=="TOP"?D:0.45*D}
+  else if(o.zone=="F"||o.zone=="A"){o.z0=0;o.z1=Math.min(D,Math.max(2*k2,0.4*D))}
+  else{if(k2<0.5*D){o.z0=0;o.z1=Math.min(D,2*k2)}else{o.z1=D;o.z0=Math.max(0,2*k2-D)}if(o.z1-o.z0>0.45*D){o.z0=Math.max(0,k2-0.2*D);o.z1=Math.min(D,k2+0.2*D)}if(o.z1-o.z0<0.06*D)o.z1=o.z0+0.06*D}
+  const tc=Math.abs(isFinite(t.tcg)?t.tcg:(o.side=="C"?0:B/4));if(o.side=="C"){const w=o.zone=="C"?B*0.3:Math.min(B,Math.max(B*0.3,B-4*tc));o.y0=-w/2;o.y1=w/2}else{const yin=Math.min(B/2-0.6,Math.max(0.6,2*tc-B/2));o.y0=o.side=="P"?-B/2:yin;o.y1=o.side=="P"?-yin:B/2}});
+ const zb={F:[-L/2-2,hf],C:[hf,ha],E:[ha,L/2+5],A:[ha,L/2+5]},lanes={};
+ tanks.forEach(o=>{const key=(o.zone=="A"?"E":o.zone)+o.lv+(o.zone=="C"?(o.side=="C"?"C":"W"):o.side);(lanes[key]=lanes[key]||[]).push(o)});
+ Object.values(lanes).forEach(a=>{const byPos={};a.forEach(o=>{const k=o.t.lcg.toFixed(1);(byPos[k]=byPos[k]||[]).push(o)});const pos=Object.keys(byPos).map(Number).sort((p,q)=>p-q);
+  pos.forEach((p,i)=>{const grp=byPos[p.toFixed(1)],z=zb[grp[0].zone];let lo=i?(pos[i-1]+p)/2:z[0],hi=i<pos.length-1?(p+pos[i+1])/2:z[1];lo=Math.max(lo,z[0]);hi=Math.min(hi,z[1]);
+   let half=Math.max(0.8,Math.min(p-lo,hi-p));const hold=out.find(h=>h.k=="hold"&&Math.abs((h.x0+h.x1)/2-p)<0.12*(h.x1-h.x0));
+   if(grp[0].zone=="C"&&hold&&pos.length==1)half=(hold.x1-hold.x0)/2;
+   if(grp[0].zone!="C"){const o=grp[0],cap=o.t.vol>0?o.t.vol/Math.max(0.5,(o.z1-o.z0)*(o.y1-o.y0))/2:half;half=Math.max(1,Math.min(half,cap*1.3))}
+   grp.forEach(o=>{if(o.zone=="F"){o.x1=hf;o.x0=Math.max(-L/2-3,Math.min(2*p-hf,hf-1.5))}else if(o.zone=="A"){o.x1=L/2+5;o.x0=Math.min(2*p-o.x1,L/2+3.5)}else{const h2=o.zone=="C"?half:Math.max(1.5,half);o.x0=p-h2;o.x1=p+h2}out.push(o)})})});
+ const rk=i=>i.zone=="F"||i.zone=="A"?0:1;out.sort((a,b)=>rk(a)-rk(b));return{items:out,hf,ha,even}}
+window.ssLayout=layout;
+/* ---- drawing ---- */
+const COL={hold:"#c48a45",bal:"#3a8fd0",fo:"#d08a2a",do:"#c9a227",fw:"#5fc1a8",gw:"#8a8f9c"};
+const r1=x=>Math.round(x*10)/10;
+const shortN=n=>String(n).replace(/Hold No\.? ?/i,"H").replace(/^No\.? ?(\d+)\s*(D\/?B)?\s*(WBT|W\.B\.T)?\s*[-\s]?(P|S)?$/i,(m,a,b,c)=>(b?"DB":"")+a).replace(/\s*\((C|P|S)\)$/,"").replace(/[-\s](P|S)$/,"");
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+/* o: {id, ship, lay, dr:{F,A}|null, mode:"status"|"cargo", tanks:true} */
+window.ssSide=function(o){const{ship,lay}=o,W=320,X=m=>10+(ship.L/2+6-m)*(W-20)/(ship.L+10),st=X(ship.L/2+6),bw=X(-ship.L/2-4),id=o.id,cargo=o.mode=="cargo";
+ const H=cargo?168:156,sz=82/ship.D,Z=z=>(cargo?118:112)-z*sz,dr=o.dr,trim=dr?dr.A-dr.F:0,ang=Math.max(-6,Math.min(6,Math.atan2(trim*sz*2.5,W)*180/Math.PI));
+ const hp=`M${r1(st)} ${r1(Z(ship.D))} L${r1(bw-6)} ${r1(Z(ship.D))} L${r1(bw)} ${r1(Z(ship.D*0.55))} L${r1(bw-8)} ${r1(Z(0))} L${r1(X(ship.L/2-8))} ${r1(Z(0))} L${r1(st)} ${r1(Z(ship.D*0.45))} Z`;
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;border-radius:10px"><defs><linearGradient id="${id}sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a2c"/><stop offset="1" stop-color="#10304d"/></linearGradient><linearGradient id="${id}se" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6fa8" stop-opacity=".55"/><stop offset="1" stop-color="#0b2c4a" stop-opacity=".9"/></linearGradient><linearGradient id="${id}cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d39a52"/><stop offset="1" stop-color="#9c6a30"/></linearGradient><clipPath id="${id}cl"><path d="${hp}"/></clipPath></defs><rect width="${W}" height="${H}" fill="url(#${id}sk)"/>`;
+ s+=`<g transform="rotate(${ang.toFixed(2)} 160 ${r1(Z(ship.D/2))})">`;
+ const dx0=X(ship.L/2-1),dx1=X(Math.max(lay.ha+7,ship.L/2-26));s+=`<rect x="${r1(dx0)}" y="${r1(Z(ship.D+8))}" width="${r1(dx1-dx0)}" height="${r1(8*sz)}" rx="1.5" fill="#24324a" stroke="#4aa8ff"/><rect x="${r1(dx0-2)}" y="${r1(Z(ship.D+10.5))}" width="${r1(dx1-dx0+4)}" height="${r1(2.5*sz)}" fill="#24324a" stroke="#4aa8ff"/>`;
+ for(let k=0;k<3;k++)s+=`<rect x="${r1(dx0+3+k*7)}" y="${r1(Z(ship.D+6.5))}" width="4" height="3" fill="#8fd3ff" opacity=".5"/>`;
+ s+=`<path d="${hp}" fill="#1e2a3c"/><g clip-path="url(#${id}cl)">`;
+ const tk=lay.items.filter(i=>i.k!="hold"&&!(i.zone=="C"&&i.lv=="TOP")&&(i.side!="S"||!lay.items.some(j=>j!==i&&j.side=="P"&&j.t.lcg==i.t.lcg&&j.lv==i.lv&&j.k==i.k)));
+ tk.forEach(i=>{const x=X(i.x1),w=X(i.x0)-x,y=Z(i.z1),h=(i.z1-i.z0)*sz;if(cargo||!(i.f>=0)){s+=`<rect x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}" fill="#132033" stroke="#33465f" stroke-width=".5"${cargo?"":` data-ti="${i.ix}"`}/>`;return}
+  const f=Math.min(1,i.f/100);s+=`<g data-ti="${i.ix}"><rect x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}" fill="#0b1623" stroke="#3a4a60" stroke-width=".6"/><rect x="${r1(x)}" y="${r1(y+h*(1-f))}" width="${r1(w)}" height="${r1(h*f)}" fill="${COL[i.k]}" opacity=".85"/></g>`;
+  const lab=shortN(i.t.n);if(w>lab.length*3.6&&h>7)s+=`<text x="${r1(x+w/2)}" y="${r1(y+h/2+2)}" fill="#fff" font-size="6" text-anchor="middle" pointer-events="none">${esc(lab)}</text>`});
+ s+=`<text x="${r1((X(lay.ha)+X(ship.L/2))/2)}" y="${r1(Z(ship.D*0.72))}" fill="#7d8ea3" font-size="7.5" text-anchor="middle">E/R</text>`;
+ let lb="";lay.items.filter(i=>i.k=="hold").forEach(i=>{const x=X(i.x1),w=X(i.x0)-x,y=Z(ship.D),h=(ship.D-i.z0)*sz,has=i.f>=0,f=has?Math.min(1,i.f/100):0,ov=i.f>100.01;
+  s+=`<g data-ti="${i.ix}"><rect x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}" fill="#0b1623" stroke="#3a4a60" stroke-width=".7"/>`+(f>0?`<rect x="${r1(x+.6)}" y="${r1(y+h*(1-f))}" width="${r1(w-1.2)}" height="${r1(h*f)}" fill="${ov?"#d0453a":`url(#${id}cg)`}"/><path d="M${r1(x+.6)} ${r1(y+h*(1-f))} h${r1(w-1.2)}" stroke="#f0c27e" stroke-width="1" opacity=".8"/>`:"")+`</g>`;
+  const nm=shortN(i.t.n);lb+=`<text x="${r1(x+w/2)}" y="${r1(y+12)}" fill="#fff" font-size="${w>34?8.5:7}" font-weight="700" text-anchor="middle" pointer-events="none">${esc(nm)}${has&&w>30?` <tspan font-weight="500" font-size="7">${i.f.toFixed(cargo?1:0)}%</tspan>`:""}</text>`;
+  if(cargo&&i.t.t>0)lb+=`<rect x="${r1(x+w/2-17)}" y="${r1(y-13)}" width="34" height="10" rx="5" fill="#0b1623" stroke="#e8a91f" stroke-width=".6"/><text x="${r1(x+w/2)}" y="${r1(y-5.6)}" fill="#ffd27a" font-size="6.8" font-weight="600" text-anchor="middle">${fmt(i.t.t)} t</text>`});
+ s+=`</g><path d="${hp}" fill="none" stroke="#4aa8ff" stroke-width="1.3"/>${lb}<line x1="${r1(X(0))}" y1="${r1(Z(ship.D+1))}" x2="${r1(X(0))}" y2="${r1(Z(-1.5))}" stroke="#e8a91f" stroke-dasharray="2 2" stroke-width=".7"/></g>`;
+ if(dr){const wl=Z((dr.F+dr.A)/2);let w="";for(let x=0;x<W;x+=20)w+=` q5 -2 10 0 t10 0`;s+=`<path d="M0 ${r1(wl)}${w} V${H} H0 Z" fill="url(#${id}se)" pointer-events="none"/><line x1="0" y1="${r1(wl)}" x2="${W}" y2="${r1(wl)}" stroke="#8fd3ff" stroke-width=".8" opacity=".8"/>`;
+  s+=`<g font-size="9.5" fill="#fff" font-weight="600"><text x="10" y="${H-8}">AFT ${dr.A.toFixed(3)}</text><text x="160" y="${H-8}" text-anchor="middle">MID ${(dr.M!=null?dr.M:(dr.F+dr.A)/2).toFixed(3)}</text><text x="${W-10}" y="${H-8}" text-anchor="end">FWD ${dr.F.toFixed(3)}</text></g>`}
+ else s+=`<text x="160" y="${H-8}" fill="#9fb3c8" font-size="9" text-anchor="middle">${o.noDr||"Enter the drafts to show the waterline"}</text>`;
+ return s+`</svg>`};
+window.ssTop=function(o){const{ship,lay}=o,W=320,X=m=>10+(ship.L/2+6-m)*(W-20)/(ship.L+10),st=X(ship.L/2+6),bw=X(-ship.L/2-4),id=o.id,cargo=o.mode=="cargo";
+ const H=cargo?104:128,B=ship.B,sy=(H-(cargo?22:28))/B,Y=y=>H/2+y*sy,hw=B*(cargo?0.36:0.30);
+ const hp=`M${r1(st)} ${r1(Y(-B/2))} L${r1(X(-ship.L/2+14))} ${r1(Y(-B/2))} Q${r1(bw-2)} ${r1(Y(-B/2))} ${r1(bw)} ${r1(Y(0))} Q${r1(bw-2)} ${r1(Y(B/2))} ${r1(X(-ship.L/2+14))} ${r1(Y(B/2))} L${r1(st)} ${r1(Y(B/2))} Z`;
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;border-radius:10px;margin-top:6px"><defs><linearGradient id="${id}cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d39a52"/><stop offset="1" stop-color="#9c6a30"/></linearGradient><clipPath id="${id}cl"><path d="${hp}"/></clipPath></defs><rect width="${W}" height="${H}" fill="#0e2236"/><path d="${hp}" fill="#1e2a3c"/><g clip-path="url(#${id}cl)">`;
+ lay.items.forEach(i=>{if(cargo&&i.k!="hold")return;let y0,y1,lab="";const x=X(i.x1),w=X(i.x0)-x,has=i.f>=0,f=has?Math.min(1,i.f/100):0;
+  if(i.k=="hold"){y0=-hw;y1=hw;const yy=Y(y0),h=(y1-y0)*sy;
+   s+=`<g data-ti="${i.ix}"><rect x="${r1(x)}" y="${r1(yy)}" width="${r1(w)}" height="${r1(h)}" fill="#0b1623" stroke="#3a4a60" stroke-width=".7"/>`+(f>0?`<rect x="${r1(x+2)}" y="${r1(yy+2)}" width="${r1(w-4)}" height="${r1(h-4)}" rx="2" fill="${i.f>100.01?"#d0453a":`url(#${id}cg)`}" opacity="${(0.35+0.65*f).toFixed(2)}"/>`:"")+`<rect x="${r1(x+w*0.2)}" y="${r1(yy+h*0.22)}" width="${r1(w*0.6)}" height="${r1(h*0.56)}" rx="1.5" fill="none" stroke="#f0c27e" stroke-width=".6" opacity=".6"/></g>`;
+   s+=`<text x="${r1(x+w/2)}" y="${r1(Y(0)-1)}" fill="#fff" font-size="8.5" font-weight="700" text-anchor="middle" pointer-events="none">${esc(shortN(i.t.n))}</text>`+(cargo&&i.t.t>0?`<text x="${r1(x+w/2)}" y="${r1(Y(0)+8)}" fill="#fff" font-size="6.8" text-anchor="middle" pointer-events="none">${fmt(i.t.t)} t</text>`:"");return}
+  if(i.zone=="C"&&i.side=="C"&&i.lv!="TOP"){const ou=B/2-0.6,m=(ou+hw)/2,yy0=Y(-m),yy1=Y(hw+0.3),h=Math.abs(Y(-(hw+0.3))-yy0),f2=f;[[Y(-m),h],[Y(hw+0.3),h]].forEach(([yy,hh])=>{s+=`<g data-ti="${i.ix}"><rect x="${r1(x)}" y="${r1(yy)}" width="${r1(w)}" height="${r1(hh)}" fill="#0b1623" stroke="#3a4a60" stroke-width=".6"/>`+(f2>0?`<rect x="${r1(x)}" y="${r1(yy)}" width="${r1(w*f2)}" height="${r1(hh)}" fill="${COL[i.k]}" opacity=".85"/>`:"")+`</g>`});return}
+  if(i.zone=="C"){const sg=i.side=="P"?-1:1,ou=B/2-0.6,m=(ou+hw)/2;if(i.side=="C"){y0=-1.2;y1=1.2}else if(i.lv=="TOP"){y0=sg*ou;y1=sg*m}else{y0=sg*m;y1=sg*(hw+0.3)}}
+  else{const sh=B/2-0.6;y0=Math.max(-sh,Math.min(sh,i.y0));y1=Math.max(-sh,Math.min(sh,i.y1));lab=shortN(i.t.n)}
+  const yy=Y(Math.min(y0,y1)),h=Math.abs(y1-y0)*sy;
+  s+=`<g data-ti="${i.ix}"><rect x="${r1(x)}" y="${r1(yy)}" width="${r1(w)}" height="${r1(h)}" fill="#0b1623" stroke="#3a4a60" stroke-width=".6"/>`+(f>0?`<rect x="${r1(x)}" y="${r1(yy)}" width="${r1(w*f)}" height="${r1(h)}" fill="${COL[i.k]}" opacity=".85"/>`:"")+`</g>`;
+  if(lab&&w>lab.length*3.4&&h>7)s+=`<text x="${r1(x+w/2)}" y="${r1(yy+h/2+2)}" fill="#fff" font-size="6" text-anchor="middle" pointer-events="none">${esc(lab)}</text>`});
+ s+=`</g><path d="${hp}" fill="none" stroke="#4aa8ff" stroke-width="1.2"/><line x1="${r1(X(0))}" y1="4" x2="${r1(X(0))}" y2="${H-10}" stroke="#e8a91f" stroke-dasharray="2 2" stroke-width=".7"/><text x="${r1(X(0))}" y="${H-2}" fill="#e8a91f" font-size="7" text-anchor="middle">midship</text><text x="6" y="10" fill="#9fb3c8" font-size="7.5">PORT</text><text x="6" y="${H-3}" fill="#9fb3c8" font-size="7.5">STBD</text><text x="${W-6}" y="10" fill="#9fb3c8" font-size="7.5" text-anchor="end">FWD →</text>`;
+ if(!cargo)s+=`<text x="${r1((X(lay.hf)+X(lay.ha))/2)}" y="${r1(Y(-B/2)-2.5)}" fill="#7d8ea3" font-size="6.3" text-anchor="middle">outer strip: topside tanks · inner strip: double-bottom tanks</text>`;
+ return s+`</svg>`};
+
+/* ---- Ship Status page ---- */
+const tile=(l,v,u,c)=>`<div><small>${l}</small><b${c?` class="${c}"`:""}>${v}</b><small>${u}</small></div>`;
+let SSI=[];
+function ssData(){const ship=ssShip(),G=ssCap();
+ /* hold fill from Cargo Distribution */
+ (G.hold||[]).forEach((h,i)=>{const w=kv("cd_w"+i),p=kv("cd_p"+i);if(!isNaN(p)){h.f=p;h.t=w}});
+ const T=window.__tk,TB=T&&T.tank;["bal","fo","do","fw","gw"].forEach(g=>(G[g]||[]).forEach(t=>{const r=TB?T.tank(g,t.tid):null;if(r&&!isNaN(r.v)&&t.vol>0){t.f=r.v/t.vol*100;t.t=r.w;t.v=r.v}}));
+ const lay=layout(ship,G);SSI=lay.items;lay.items.forEach((it,ix)=>{it.ix=ix;it.f=it.t.f});return{ship,G,lay}}
+function drafts(){const fp=kv("ds_fp"),ap=kv("ds_ap"),mp=kv("ds_mp");if(!isNaN(fp)&&!isNaN(ap))return{F:fp,A:ap,M:isNaN(mp)?null:mp,src:"at perpendiculars"};
+ const m=(a,b)=>{const x=iv(a),y=iv(b);return isNaN(x)?y:isNaN(y)?x:(x+y)/2},F=m("dfp","dfs"),A=m("dap","das"),M=m("dmp","dms");return isNaN(F)||isNaN(A)?null:{F,A,M:isNaN(M)?null:M,src:"at marks"}}
+window.ssRender=function(){const P=$("ss");if(!P||P.style.display=="none")return;try{
+ const{ship,G,lay}=ssData(),dr=drafts(),opn=typeof OP!="undefined"&&OP=="disc"?"Discharging":"Loading",smn={initial:"Initial",inter:"Intermediate",final:"Final"}[typeof SM!="undefined"?SM:"final"]||"";
+ const fp=kv("ds_fp"),ap=kv("ds_ap"),mp=kv("ds_mp"),dfl=[fp,ap,mp].some(isNaN)?NaN:(fp+ap)/2-mp,trim=dr?dr.A-dr.F:NaN,qm=kv("ds_mom");
+ const tot=g=>{try{return window.__tk?window.__tk.totals(g).w:0}catch(e){return 0}},bal=tot("bal"),oil=tot("fo")+tot("do")+tot("fw");
+ let cg=kv("ds_cargo");if(isNaN(cg)){let s=0,n=0;(G.hold||[]).forEach(h=>{if(h.t>0){s+=h.t;n++}});cg=n?s:NaN}
+ const p=iv("dmp"),s=iv("dms"),B=iv("spB"),lst=!isNaN(p)&&!isNaN(s)&&B>0?Math.atan((s-p)/B)*180/Math.PI:NaN,mx=Math.max(isNaN(p)?-1:p,isNaN(s)?-1:s),Dm=iv("spD"),kl=iv("spKeel")||0;
+ const fb=Dm>0&&mx>0?Dm+kl-mx:NaN;let ll=null;try{const R=llLines().filter(r=>r.d>0);ll=R.find(r=>/summer|^s\b/i.test(r.n))||R[0]||null}catch(e){}
+ const est=$("dsOm")&&$("dsOm").value,f3=x=>isNaN(x)?"–":x.toFixed(3),f0=x=>isNaN(x)?"–":fmt(x),noCap=!(G.hold||[]).length;
+ let h=`<div class="card ssc"><h2>Side view — trim &amp; fill</h2><div class="ssub">${esc(VCUR)} · ${smn} survey · ${opn}${est?` · <span class="sse">${est=="p"?"stbd":"port"} side estimated</span>`:""}</div>${ssSide({id:"sS",ship,lay,dr,mode:"status",noDr:"Enter the drafts in Draft Survey"})}
+<div class="k3">${tile("Trim",isNaN(trim)?"–":Math.abs(trim).toFixed(2)+" m",isNaN(trim)?"":Math.abs(trim)<0.005?"even keel":trim>0?"by stern":"by head")}${tile(isNaN(dfl)||Math.abs(dfl)<0.005?"Hog / sag":dfl>0?"Hog":"Sag",isNaN(dfl)?"–":Math.round(Math.abs(dfl)*100)+" cm",isNaN(dfl)?"":Math.abs(dfl)<0.005?"none":dfl>0?"hog":"sag",isNaN(dfl)?"":Math.abs(dfl)>0.1?"warn":"ok")}${tile("Mean (QM)",f3(qm),"m")}</div></div>`;
+ h+=`<div class="card ssc"><h2>Top view — holds &amp; tanks</h2>${ssTop({id:"sT",ship,lay,mode:"status"})}<div class="ssinfo" id="ssInfo">Tap a hold or tank for its tonnes and %.</div>
+<div class="lg">${[["Cargo",COL.hold],["Ballast",COL.bal],["Fuel oil",COL.fo],["Diesel",COL.do],["Fresh water",COL.fw],["Empty","#0b1623"]].map(x=>`<span><i style="background:${x[1]}"></i>${x[0]}</span>`).join("")}</div>
+<div class="k3">${tile("Cargo",f0(cg),"t")}${tile("Ballast",f0(bal),"t")}${tile("FO / DO / FW",f0(oil),"t")}</div>
+<div class="ssn">${noCap?"Add the holds and tanks in the Capacity Plan to draw them. ":""}${lay.even?"Holds spaced evenly: enter their Mid G in the Capacity Plan. ":""}Each hold and tank sits at its Capacity Plan Mid G (length to scale); TCG sets port / stbd, KG sets double bottom or topside. Tank sizes are estimated. Hold fill from Cargo Distribution, tanks from Tank Sounding.${ship.ok?"":" Ship's Particulars LPP, breadth or depth missing: sample size used."}</div></div>`;
+ /* end view */
+ const ang=isNaN(lst)?0:Math.max(-12,Math.min(12,lst*6)),bh=60,bwid=120,dmn=isNaN(p)&&isNaN(s)?NaN:(isNaN(p)?s:isNaN(s)?p:(p+s)/2),Dd=Dm>0?Dm:ship.D,wy=46+bh*(1-(isNaN(dmn)?0.55:Math.min(0.95,dmn/Dd)));
+ h+=`<div class="card ssc"><h2>End view — list</h2><svg viewBox="0 0 320 130" width="100%" style="display:block;border-radius:10px"><rect width="320" height="130" fill="#0e2236"/><text x="160" y="16" fill="#9fb3c8" font-size="9" text-anchor="middle">${isNaN(lst)?"list –":Math.abs(lst)<0.005?"upright":"list "+Math.abs(lst).toFixed(2)+"° to "+(lst>0?"stbd":"port")}${isNaN(lst)?"":" (drawn ×6)"}</text>
+<g transform="rotate(${ang.toFixed(2)} 160 ${r1(wy)})"><path d="M${160-bwid/2} 46 H${160+bwid/2} V${46+bh-14} Q${160+bwid/2} ${46+bh} ${160+bwid/2-14} ${46+bh} H${160-bwid/2+14} Q${160-bwid/2} ${46+bh} ${160-bwid/2} ${46+bh-14} Z" fill="#1e2a3c" stroke="#4aa8ff" stroke-width="1.2"/><line x1="160" y1="40" x2="160" y2="${46+bh+4}" stroke="#e8a91f" stroke-dasharray="2 2" stroke-width=".7"/></g>
+<rect x="0" y="${r1(wy)}" width="320" height="${r1(130-wy)}" fill="#1b5c8f" opacity=".45"/><line x1="0" y1="${r1(wy)}" x2="320" y2="${r1(wy)}" stroke="#8fd3ff"/>
+<text x="${160-bwid/2-6}" y="${r1(wy-4)}" fill="#fff" font-size="9.5" text-anchor="end">P ${f3(p)}</text><text x="${160+bwid/2+6}" y="${r1(wy-4)}" fill="#fff" font-size="9.5">S ${f3(s)}</text></svg>
+<div class="k3">${tile("List",isNaN(lst)?"–":Math.abs(lst).toFixed(2)+"°",isNaN(lst)?"":Math.abs(lst)<0.005?"upright":"to "+(lst>0?"stbd":"port"))}${tile("Freeboard",isNaN(fb)?"–":fb.toFixed(2)+" m",isNaN(fb)?"needs depth":"min, "+(s>=p?"stbd":"port"))}${ll&&mx>0?tile("Load line",esc(ll.n.length>8?ll.n.slice(0,8):ll.n),(ll.d-mx>=0?(ll.d-mx).toFixed(2)+" m to mark":(mx-ll.d).toFixed(2)+" m over"),ll.d-mx>=0?"ok":"warn"):tile("Load line","–","enter max drafts")}</div>
+<div class="ssn">Freeboard = depth + keel − deeper midship draft. Load line: mark draft − deeper midship draft (no density allowance).</div></div>`;
+ const dd=iv("dd");h+=`<div class="card ssc"><h2>Condition</h2><div class="k3">${tile("Displacement",f0(kv("ds_fd")),"t")}${tile("Deadweight",f0(kv("ds_dw")),"t")}${tile("Cargo",f0(cg),"t")}</div><div class="k3">${tile("TPC",isNaN(kv("ds_tpc"))?"–":kv("ds_tpc").toFixed(1),"t/cm")}${tile("MTC",isNaN(kv("ds_mtc"))?"–":kv("ds_mtc").toFixed(0),"t·m")}${tile("Density",isNaN(dd)?"–":dd.toFixed(4),"t/m³")}</div><div class="ssn">From the selected survey in Draft Survey.</div></div>`;
+ P.innerHTML=h}catch(e){P.innerHTML='<div class="card"><div class="note" style="padding:12px">Ship Status could not be drawn: '+esc(String(e&&e.message||e))+'</div></div>'}};
+document.addEventListener("click",e=>{const g=e.target.closest("#ss [data-ti]");if(!g)return;const it=SSI[+g.dataset.ti];if(!it)return;const t=it.t,I=$("ssInfo");if(!I)return;
+ I.innerHTML=`<b>${esc(t.n)}</b> · `+(it.k=="hold"?(t.t>0?fmt(t.t)+" t · ":"")+(t.f>=0?t.f.toFixed(1)+" %":"no cargo plan"):(t.t>=0?fmt(t.t)+" t · ":"")+(t.f>=0?t.f.toFixed(0)+" %":"not sounded"))+(t.vol>0?` · ${fmt(t.vol)} m³`:"")+` · Mid G ${t.lcg>0?"+":""}${(+t.lcg).toFixed(1)}`;
+ document.querySelectorAll("#ss [data-ti].sel").forEach(x=>x.classList.remove("sel"));document.querySelectorAll(`#ss [data-ti="${g.dataset.ti}"]`).forEach(x=>x.classList.add("sel"))});
+let ssT=0;document.addEventListener("input",()=>{clearTimeout(ssT);ssT=setTimeout(()=>{if($("ss")&&$("ss").style.display!="none")ssRender()},250)});
+document.querySelectorAll('[data-v="cd"]').forEach(b=>b.addEventListener("click",()=>setTimeout(()=>{const f=$("cdfig");if(f&&f.dataset.dirty)calc()},0)));
+document.querySelectorAll('[data-v="ss"]').forEach(b=>b.addEventListener("click",()=>setTimeout(ssRender,0)));
+/* ---- non-blocking setup reminder ---- */
+window.ssBanner=function(v,miss,names,go){document.querySelectorAll(".sugb").forEach(x=>x.remove());if(!miss.length)return;const P=$(v);if(!P)return;
+ const d=document.createElement("div");d.className="sugb";d.innerHTML=`<span class="i">⚠</span><span class="t">Results need: ${miss.map(k=>"<b>"+esc(names[k])+"</b>").join(", ")}. You can fill this page now.</span><button type="button" class="sg">Set up ›</button><button type="button" class="sx" aria-label="Close">×</button>`;
+ d.querySelector(".sg").onclick=()=>{d.remove();go(miss[0])};d.querySelector(".sx").onclick=()=>d.remove();P.insertBefore(d,P.firstChild)};
+try{calc()}catch(e){}
+})();
+
 </script>
 </body></html>
